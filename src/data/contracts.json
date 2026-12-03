@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T02:49:47.693Z",
-  "count": 769,
+  "generated_at": "2026-12-03T07:37:44.573Z",
+  "count": 773,
   "window": {
     "start": "2023-10-01",
-    "end": "2026-12-02"
+    "end": "2026-12-03"
   },
   "contracts": [
     {
@@ -32,10 +32,10 @@
       "award_id": "W911QX20C0023",
       "recipient": "ECS FEDERAL, LLC",
       "recipient_slug": "ecs-federal-llc",
-      "amount": 120492195.74,
+      "amount": 121014195.74,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
-      "sub_agency": "Defense Contract Management Agency",
+      "sub_agency": "Department of the Army",
       "description": "RESEARCH AND DEVELOPMENT EFFORT TO DESIGN AND DEVELOP PROTOTYPES TO ARTIFICIAL INTELLIGENCE/MACHINE LEARNING ALGORITHMS.",
       "start_date": "2020-04-23",
       "end_date": "2027-03-11",
@@ -97,13 +97,13 @@
       "award_id": "W911QX25C0002",
       "recipient": "ECS FEDERAL, LLC",
       "recipient_slug": "ecs-federal-llc",
-      "amount": 83498695.2,
+      "amount": 83998695.2,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
       "sub_agency": "Department of the Army",
       "description": "CONTRACT TO RESEARCH, DEVELOP, MODIFY, DEPLOY, OPERATE, AND MAINTAIN ARTIFICIAL INTELLIGENCE/MACHINE LEARNING (AI/ML) ALGORITHMS AND MODELS.",
       "start_date": "2025-01-30",
-      "end_date": "2027-07-16",
+      "end_date": "2027-07-29",
       "naics_code": "541715",
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC11",
@@ -308,6 +308,28 @@
       ]
     },
     {
+      "id": "CONT_AWD_W911QX24C0009_9700_-NONE-_-NONE-",
+      "award_id": "W911QX24C0009",
+      "recipient": "EXPEDITION TECHNOLOGY, LLC",
+      "recipient_slug": "expedition-technology-llc",
+      "amount": 20834359.64,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Army",
+      "description": "ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING-ENABLING TECHNOLOGIES FOR EXPEDITIONARY MANEUVER AND AIR/GROUND RECONNAISSANCE TITLED SPOONMAN UNDER BAA TOPIC ID: ARL-BAA-0037",
+      "start_date": "2024-04-05",
+      "end_date": "2029-04-04",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC35",
+      "psc_desc": "NATIONAL DEFENSE R&D SVCS; DEFENSE-RELATED ACTIVITIES; R&D FACILITIES & MAJ EQUIP",
+      "pop_state": "VA",
+      "matched_keywords": [
+        "artificial intelligence",
+        "machine learning"
+      ]
+    },
+    {
       "id": "CONT_AWD_FA873023CB027_9700_-NONE-_-NONE-",
       "award_id": "FA873023CB027",
       "recipient": "NEXTGEN FEDERAL SYSTEMS LLC",
@@ -373,6 +395,49 @@
       ]
     },
     {
+      "id": "CONT_AWD_W911QX25F0024_9700_W911QX25D0007_9700",
+      "award_id": "W911QX25F0024",
+      "recipient": "MORSECORP, INC",
+      "recipient_slug": "morsecorp-inc",
+      "amount": 19844112.23,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Army",
+      "description": "COMMERCIAL SOLUTIONS OPENING FOR RESEARCH AND DEVELOPMENT FOR SYSTEM-WIDE TEST AND EVALUATION (T&E) AND APPLIED ARTIFICIAL INTELLIGENCE (AI) AND MACHINE LEARNING (ML), TASK ORDER #1.",
+      "start_date": "2025-03-10",
+      "end_date": "2028-03-10",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC35",
+      "psc_desc": "NATIONAL DEFENSE R&D SVCS; DEFENSE-RELATED ACTIVITIES; R&D FACILITIES & MAJ EQUIP",
+      "pop_state": "MA",
+      "matched_keywords": [
+        "artificial intelligence",
+        "machine learning"
+      ]
+    },
+    {
+      "id": "CONT_AWD_HR001124C0310_9700_-NONE-_-NONE-",
+      "award_id": "HR001124C0310",
+      "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
+      "recipient_slug": "northrop-grumman-systems-corporation",
+      "amount": 19572098,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Defense Advanced Research Projects Agency",
+      "description": "ARTIFICIAL INTELLIGENCE REINFORCEMENTS (AIR)",
+      "start_date": "2024-02-07",
+      "end_date": "2028-02-06",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC13",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; EXPERIMENTAL DEVELOPMENT",
+      "pop_state": "MD",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
       "id": "CONT_AWD_W911QX25C0005_9700_-NONE-_-NONE-",
       "award_id": "W911QX25C0005",
       "recipient": "METRON INCORPORATED",
@@ -388,28 +453,6 @@
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC12",
       "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; APPLIED RESEARCH",
-      "pop_state": "VA",
-      "matched_keywords": [
-        "artificial intelligence",
-        "machine learning"
-      ]
-    },
-    {
-      "id": "CONT_AWD_W911QX24C0009_9700_-NONE-_-NONE-",
-      "award_id": "W911QX24C0009",
-      "recipient": "EXPEDITION TECHNOLOGY, LLC",
-      "recipient_slug": "expedition-technology-llc",
-      "amount": 17991359.64,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Department of the Army",
-      "description": "ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING-ENABLING TECHNOLOGIES FOR EXPEDITIONARY MANEUVER AND AIR/GROUND RECONNAISSANCE TITLED SPOONMAN UNDER BAA TOPIC ID: ARL-BAA-0037",
-      "start_date": "2024-04-05",
-      "end_date": "2029-04-04",
-      "naics_code": "541715",
-      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
-      "psc_code": "AC35",
-      "psc_desc": "NATIONAL DEFENSE R&D SVCS; DEFENSE-RELATED ACTIVITIES; R&D FACILITIES & MAJ EQUIP",
       "pop_state": "VA",
       "matched_keywords": [
         "artificial intelligence",
@@ -463,7 +506,7 @@
       "award_id": "FA239125CB010",
       "recipient": "UNIVERSITY OF DAYTON",
       "recipient_slug": "university-of-dayton",
-      "amount": 16535633.4,
+      "amount": 16160573.4,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
       "sub_agency": "Department of the Air Force",
@@ -475,27 +518,6 @@
       "psc_code": "AC13",
       "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; EXPERIMENTAL DEVELOPMENT",
       "pop_state": "OH",
-      "matched_keywords": [
-        "artificial intelligence"
-      ]
-    },
-    {
-      "id": "CONT_AWD_HR001124C0310_9700_-NONE-_-NONE-",
-      "award_id": "HR001124C0310",
-      "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
-      "recipient_slug": "northrop-grumman-systems-corporation",
-      "amount": 15915495,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Defense Advanced Research Projects Agency",
-      "description": "ARTIFICIAL INTELLIGENCE REINFORCEMENTS (AIR)",
-      "start_date": "2024-02-07",
-      "end_date": "2028-02-06",
-      "naics_code": "541715",
-      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
-      "psc_code": "AC13",
-      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; EXPERIMENTAL DEVELOPMENT",
-      "pop_state": "MD",
       "matched_keywords": [
         "artificial intelligence"
       ]
@@ -543,28 +565,6 @@
       ]
     },
     {
-      "id": "CONT_AWD_W911QX25F0024_9700_W911QX25D0007_9700",
-      "award_id": "W911QX25F0024",
-      "recipient": "MORSECORP, INC",
-      "recipient_slug": "morsecorp-inc",
-      "amount": 14279614.07,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Department of the Army",
-      "description": "COMMERCIAL SOLUTIONS OPENING FOR RESEARCH AND DEVELOPMENT FOR SYSTEM-WIDE TEST AND EVALUATION (T&E) AND APPLIED ARTIFICIAL INTELLIGENCE (AI) AND MACHINE LEARNING (ML), TASK ORDER #1.",
-      "start_date": "2025-03-10",
-      "end_date": "2028-03-10",
-      "naics_code": "541715",
-      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
-      "psc_code": "AC35",
-      "psc_desc": "NATIONAL DEFENSE R&D SVCS; DEFENSE-RELATED ACTIVITIES; R&D FACILITIES & MAJ EQUIP",
-      "pop_state": "MA",
-      "matched_keywords": [
-        "artificial intelligence",
-        "machine learning"
-      ]
-    },
-    {
       "id": "CONT_AWD_1333BJ26F00284002_1344_1333LB24A00000001_1323",
       "award_id": "1333BJ26F00284002",
       "recipient": "FOUR POINTS TECHNOLOGY, L.L.C.",
@@ -580,6 +580,49 @@
       "naics_desc": "OTHER COMPUTER RELATED SERVICES",
       "psc_code": "DA01",
       "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+      "pop_state": "VA",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "id": "CONT_AWD_SP470125C0100_9700_-NONE-_-NONE-",
+      "award_id": "SP470125C0100",
+      "recipient": "CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY",
+      "recipient_slug": "credence-management-solutions-limited-liability-company",
+      "amount": 13569052.8,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Defense Logistics Agency",
+      "description": "PROCUREMENT INTEGRATED ENTERPRISE ENVIRONMENT ARTIFICIAL INTELLIGENCE MACHINE LEARNING TRANSFORMATION",
+      "start_date": "2025-09-25",
+      "end_date": "2027-09-24",
+      "naics_code": "541511",
+      "naics_desc": "CUSTOM COMPUTER PROGRAMMING SERVICES",
+      "psc_code": "DA01",
+      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+      "pop_state": "VA",
+      "matched_keywords": [
+        "artificial intelligence",
+        "machine learning"
+      ]
+    },
+    {
+      "id": "CONT_AWD_FA865023C7318_9700_-NONE-_-NONE-",
+      "award_id": "FA865023C7318",
+      "recipient": "CACI, INC. - FEDERAL",
+      "recipient_slug": "caci-inc-federal",
+      "amount": 13555592,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Air Force",
+      "description": "FRAMEWORK FOR ARTIFICIAL INTELLIGENCE TRUSTWORTHINESS IN HUMAN-MACHINE DELEGATION (FAITH-MD)",
+      "start_date": "2023-04-13",
+      "end_date": "2027-06-30",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC11",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; BASIC RESEARCH",
       "pop_state": "VA",
       "matched_keywords": [
         "artificial intelligence"
@@ -670,27 +713,6 @@
       ]
     },
     {
-      "id": "CONT_AWD_FA865023C7318_9700_-NONE-_-NONE-",
-      "award_id": "FA865023C7318",
-      "recipient": "CACI, INC. - FEDERAL",
-      "recipient_slug": "caci-inc-federal",
-      "amount": 12809769,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Department of the Air Force",
-      "description": "FRAMEWORK FOR ARTIFICIAL INTELLIGENCE TRUSTWORTHINESS IN HUMAN-MACHINE DELEGATION (FAITH-MD)",
-      "start_date": "2023-04-13",
-      "end_date": "2026-12-14",
-      "naics_code": "541715",
-      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
-      "psc_code": "AC11",
-      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; BASIC RESEARCH",
-      "pop_state": "VA",
-      "matched_keywords": [
-        "artificial intelligence"
-      ]
-    },
-    {
       "id": "CONT_AWD_91990022F0045_9100_91990022A0001_9100",
       "award_id": "91990022F0045",
       "recipient": "ICATALYST, INC.",
@@ -746,28 +768,6 @@
       "end_date": "2025-09-10",
       "naics_code": "541512",
       "naics_desc": "COMPUTER SYSTEMS DESIGN SERVICES",
-      "psc_code": "DA01",
-      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
-      "pop_state": "VA",
-      "matched_keywords": [
-        "artificial intelligence",
-        "machine learning"
-      ]
-    },
-    {
-      "id": "CONT_AWD_SP470125C0100_9700_-NONE-_-NONE-",
-      "award_id": "SP470125C0100",
-      "recipient": "CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY",
-      "recipient_slug": "credence-management-solutions-limited-liability-company",
-      "amount": 11364624,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Defense Logistics Agency",
-      "description": "PROCUREMENT INTEGRATED ENTERPRISE ENVIRONMENT ARTIFICIAL INTELLIGENCE MACHINE LEARNING TRANSFORMATION",
-      "start_date": "2025-09-25",
-      "end_date": "2027-09-24",
-      "naics_code": "541511",
-      "naics_desc": "CUSTOM COMPUTER PROGRAMMING SERVICES",
       "psc_code": "DA01",
       "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
       "pop_state": "VA",
@@ -850,12 +850,33 @@
       "sub_agency": "Defense Advanced Research Projects Agency",
       "description": "ARTIFICIAL INTELLIGENCE REINFORCEMENTS (AIR) PHASE 1",
       "start_date": "2024-02-12",
-      "end_date": "2028-02-12",
+      "end_date": "2026-08-21",
       "naics_code": "541715",
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC13",
       "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; EXPERIMENTAL DEVELOPMENT",
       "pop_state": "MA",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "id": "CONT_AWD_W911QX25FA054_9700_W911QX25DA011_9700",
+      "award_id": "W911QX25FA054",
+      "recipient": "SCALE AI, INC.",
+      "recipient_slug": "scale-ai-inc",
+      "amount": 9769133,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Army",
+      "description": "ARTIFICIAL INTELLIGENCE SUPPORT FOR BASIC AND APPLIED RESEARCH OF THE ARMY RESEARCH LABORATORY",
+      "start_date": "2025-08-26",
+      "end_date": "2027-08-25",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC33",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; EXPERIMENTAL DEVELOPMENT",
+      "pop_state": "DC",
       "matched_keywords": [
         "artificial intelligence"
       ]
@@ -1183,6 +1204,28 @@
       ]
     },
     {
+      "id": "CONT_AWD_W519TC26CA019_9700_-NONE-_-NONE-",
+      "award_id": "W519TC26CA019",
+      "recipient": "KONIAG EMERGING TECHNOLOGIES LLC",
+      "recipient_slug": "koniag-emerging-technologies-llc",
+      "amount": 6414158.4,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Army",
+      "description": "ARTIFICIAL INTELLIGENCE (AI) RAPID SUPPORT (AIRS) IN SUPPORT OF DEPUTY TO THE CHIEF DIGITAL ARTIFICIAL INTELLIGENCE OFFICE (CDAO) ENTERPRISE PROGRAMS (FORMERLY AI RAPID CAPABILITIES CELL)",
+      "start_date": "2026-05-29",
+      "end_date": "2027-05-28",
+      "naics_code": "518210",
+      "naics_desc": "COMPUTING INFRASTRUCTURE PROVIDERS, DATA PROCESSING, WEB HOSTING, AND RELATED SERVICES",
+      "psc_code": "R423",
+      "psc_desc": "SUPPORT- PROFESSIONAL: INTELLIGENCE",
+      "pop_state": "AK",
+      "matched_keywords": [
+        "artificial intelligence",
+        "ai"
+      ]
+    },
+    {
       "id": "CONT_AWD_2032H524F00705_2050_47QTCB21D0299_4732",
       "award_id": "2032H524F00705",
       "recipient": "ATI GOVERNMENT SOLUTIONS LLC",
@@ -1263,27 +1306,6 @@
       "psc_code": "AD92",
       "psc_desc": "R&D- DEFENSE OTHER: OTHER (APPLIED RESEARCH/EXPLORATORY DEVELOPMENT)",
       "pop_state": "MD",
-      "matched_keywords": [
-        "artificial intelligence"
-      ]
-    },
-    {
-      "id": "CONT_AWD_FA489026C0006_9700_-NONE-_-NONE-",
-      "award_id": "FA489026C0006",
-      "recipient": "KONIAG IT SYSTEMS, LLC",
-      "recipient_slug": "koniag-it-systems-llc",
-      "amount": 5721308.72,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Department of the Air Force",
-      "description": "THIS REQUIREMENT PROVIDES ENTERPRISE-LEVEL SERVICES TO ACCELERATE THE ADOPTION, TRAINING, GOVERNANCE, AND OPERATIONAL INTEGRATION OF ARTIFICIAL INTELLIGENCE (AI) AND ROBOTIC PROCESS AUTOMATION (RPA) CAPABILITIES ACROSS ACC.",
-      "start_date": "2026-04-01",
-      "end_date": "2027-03-31",
-      "naics_code": "541519",
-      "naics_desc": "OTHER COMPUTER RELATED SERVICES",
-      "psc_code": "R425",
-      "psc_desc": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
-      "pop_state": "VA",
       "matched_keywords": [
         "artificial intelligence"
       ]
@@ -1413,28 +1435,6 @@
       "pop_state": "MA",
       "matched_keywords": [
         "machine learning"
-      ]
-    },
-    {
-      "id": "CONT_AWD_W519TC26CA019_9700_-NONE-_-NONE-",
-      "award_id": "W519TC26CA019",
-      "recipient": "KONIAG EMERGING TECHNOLOGIES LLC",
-      "recipient_slug": "koniag-emerging-technologies-llc",
-      "amount": 5267244.8,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Department of the Army",
-      "description": "ARTIFICIAL INTELLIGENCE (AI) RAPID SUPPORT (AIRS) IN SUPPORT OF DEPUTY TO THE CHIEF DIGITAL ARTIFICIAL INTELLIGENCE OFFICE (CDAO) ENTERPRISE PROGRAMS (FORMERLY AI RAPID CAPABILITIES CELL)",
-      "start_date": "2026-05-29",
-      "end_date": "2027-05-28",
-      "naics_code": "518210",
-      "naics_desc": "COMPUTING INFRASTRUCTURE PROVIDERS, DATA PROCESSING, WEB HOSTING, AND RELATED SERVICES",
-      "psc_code": "R423",
-      "psc_desc": "SUPPORT- PROFESSIONAL: INTELLIGENCE",
-      "pop_state": "AK",
-      "matched_keywords": [
-        "artificial intelligence",
-        "ai"
       ]
     },
     {
@@ -1756,27 +1756,6 @@
       ]
     },
     {
-      "id": "CONT_AWD_HR001122C0007_9700_-NONE-_-NONE-",
-      "award_id": "HR001122C0007",
-      "recipient": "KITWARE INC",
-      "recipient_slug": "kitware-inc",
-      "amount": 4841792,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Defense Advanced Research Projects Agency",
-      "description": "EO14042  PERCEPTUALLY-ENABLED TASK GUIDANCE (PTG) PROGRAM TECHNICAL AREA 1 FOUNDATIONAL KNOWLEDGE IN ARTIFICIAL INTELLIGENCE ASSISTANTS",
-      "start_date": "2021-11-10",
-      "end_date": "2024-12-31",
-      "naics_code": "541715",
-      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
-      "psc_code": "AC11",
-      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; BASIC RESEARCH",
-      "pop_state": "NY",
-      "matched_keywords": [
-        "artificial intelligence"
-      ]
-    },
-    {
       "id": "CONT_AWD_N0001420C1099_9700_-NONE-_-NONE-",
       "award_id": "N0001420C1099",
       "recipient": "PACMAR TECHNOLOGIES LLC",
@@ -1793,6 +1772,27 @@
       "psc_code": "AD92",
       "psc_desc": "R&D- DEFENSE OTHER: OTHER (APPLIED RESEARCH/EXPLORATORY DEVELOPMENT)",
       "pop_state": "HI",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "id": "CONT_AWD_HR001122C0007_9700_-NONE-_-NONE-",
+      "award_id": "HR001122C0007",
+      "recipient": "KITWARE INC",
+      "recipient_slug": "kitware-inc",
+      "amount": 4723595.19,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Defense Advanced Research Projects Agency",
+      "description": "EO14042  PERCEPTUALLY-ENABLED TASK GUIDANCE (PTG) PROGRAM TECHNICAL AREA 1 FOUNDATIONAL KNOWLEDGE IN ARTIFICIAL INTELLIGENCE ASSISTANTS",
+      "start_date": "2021-11-10",
+      "end_date": "2024-12-31",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC11",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; BASIC RESEARCH",
+      "pop_state": "NY",
       "matched_keywords": [
         "artificial intelligence"
       ]
@@ -1867,7 +1867,7 @@
       "award_id": "HR001122C0009",
       "recipient": "SRI INTERNATIONAL",
       "recipient_slug": "sri-international",
-      "amount": 4452250.61,
+      "amount": 4452456.06,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
       "sub_agency": "Defense Advanced Research Projects Agency",
@@ -1879,6 +1879,27 @@
       "psc_code": "AC11",
       "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; BASIC RESEARCH",
       "pop_state": "CA",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "id": "CONT_AWD_FA489026C0006_9700_-NONE-_-NONE-",
+      "award_id": "FA489026C0006",
+      "recipient": "KONIAG IT SYSTEMS, LLC",
+      "recipient_slug": "koniag-it-systems-llc",
+      "amount": 4420276.72,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Air Force",
+      "description": "THIS REQUIREMENT PROVIDES ENTERPRISE-LEVEL SERVICES TO ACCELERATE THE ADOPTION, TRAINING, GOVERNANCE, AND OPERATIONAL INTEGRATION OF ARTIFICIAL INTELLIGENCE (AI) AND ROBOTIC PROCESS AUTOMATION (RPA) CAPABILITIES ACROSS ACC.",
+      "start_date": "2026-04-01",
+      "end_date": "2027-03-31",
+      "naics_code": "541519",
+      "naics_desc": "OTHER COMPUTER RELATED SERVICES",
+      "psc_code": "R425",
+      "psc_desc": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+      "pop_state": "VA",
       "matched_keywords": [
         "artificial intelligence"
       ]
@@ -1989,6 +2010,27 @@
       ]
     },
     {
+      "id": "CONT_AWD_W912CG24C0002_9700_-NONE-_-NONE-",
+      "award_id": "W912CG24C0002",
+      "recipient": "ACCELINT AI, LLC",
+      "recipient_slug": "accelint-ai-llc",
+      "amount": 3997889.8,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Army",
+      "description": "ARTIFICIAL INTELLIGENCE FOR MODELING AND SIMULATION",
+      "start_date": "2023-12-08",
+      "end_date": "2027-06-06",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AJ12",
+      "psc_desc": "GENERAL SCIENCE AND TECHNOLOGY R&D SERVICES; GENERAL SCIENCE AND TECHNOLOGY; APPLIED RESEARCH",
+      "pop_state": "MI",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
       "id": "CONT_AWD_2032H822F00171_2050_47QTCB21D0289_4732",
       "award_id": "2032H822F00171",
       "recipient": "ANALYTICA LLC",
@@ -2026,27 +2068,6 @@
       "psc_code": "DA10",
       "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
       "pop_state": "VA",
-      "matched_keywords": [
-        "artificial intelligence"
-      ]
-    },
-    {
-      "id": "CONT_AWD_W912CG24C0002_9700_-NONE-_-NONE-",
-      "award_id": "W912CG24C0002",
-      "recipient": "ACCELINT AI, LLC",
-      "recipient_slug": "accelint-ai-llc",
-      "amount": 3817682.07,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Department of the Army",
-      "description": "ARTIFICIAL INTELLIGENCE FOR MODELING AND SIMULATION",
-      "start_date": "2023-12-08",
-      "end_date": "2027-06-06",
-      "naics_code": "541715",
-      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
-      "psc_code": "AJ12",
-      "psc_desc": "GENERAL SCIENCE AND TECHNOLOGY R&D SERVICES; GENERAL SCIENCE AND TECHNOLOGY; APPLIED RESEARCH",
-      "pop_state": "MI",
       "matched_keywords": [
         "artificial intelligence"
       ]
@@ -2125,7 +2146,7 @@
       "sub_agency": "Department of the Army",
       "description": "873AUTHORITY. SBIR PHASE II SEQUENTIAL AWARD TO SKY PARK LABS LLC, FOR THE RESEARCH OF ADVANCED MACHINE LEARNING FOR MUNITION INSPECTIONS FOR ARMY COMBAT CAPABILITIES DEVELOPMENT COMMAND (DEVCOM) ARMAMENTS CENTER.",
       "start_date": "2023-11-27",
-      "end_date": "2026-11-26",
+      "end_date": "2027-05-26",
       "naics_code": "541715",
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC12",
@@ -2221,11 +2242,33 @@
       ]
     },
     {
+      "id": "CONT_AWD_W911QX23C0003_9700_-NONE-_-NONE-",
+      "award_id": "W911QX23C0003",
+      "recipient": "CALNET INC",
+      "recipient_slug": "calnet-inc",
+      "amount": 3256257.56,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Army",
+      "description": "ARTIFICIAL INTELLIGENCE/MACHINE LEARNING - BASE YEAR PLUS THREE (3) OPTION YEARS",
+      "start_date": "2023-05-23",
+      "end_date": "2026-10-31",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC33",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; EXPERIMENTAL DEVELOPMENT",
+      "pop_state": "MD",
+      "matched_keywords": [
+        "artificial intelligence",
+        "machine learning"
+      ]
+    },
+    {
       "id": "CONT_AWD_FA875024CB037_9700_-NONE-_-NONE-",
       "award_id": "FA875024CB037",
       "recipient": "CACI, INC. - FEDERAL",
       "recipient_slug": "caci-inc-federal",
-      "amount": 3165964,
+      "amount": 3245964,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
       "sub_agency": "Department of the Air Force",
@@ -2260,28 +2303,6 @@
       "pop_state": "NY",
       "matched_keywords": [
         "artificial intelligence"
-      ]
-    },
-    {
-      "id": "CONT_AWD_W911QX23C0003_9700_-NONE-_-NONE-",
-      "award_id": "W911QX23C0003",
-      "recipient": "CALNET INC",
-      "recipient_slug": "calnet-inc",
-      "amount": 3108057.56,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Department of the Army",
-      "description": "ARTIFICIAL INTELLIGENCE/MACHINE LEARNING - BASE YEAR PLUS THREE (3) OPTION YEARS",
-      "start_date": "2023-05-23",
-      "end_date": "2026-07-31",
-      "naics_code": "541715",
-      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
-      "psc_code": "AC33",
-      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; EXPERIMENTAL DEVELOPMENT",
-      "pop_state": "MD",
-      "matched_keywords": [
-        "artificial intelligence",
-        "machine learning"
       ]
     },
     {
@@ -2401,7 +2422,7 @@
       "sub_agency": "Department of the Air Force",
       "description": "ARTIFICIAL INTELLIGENCE (AI) ASSISTANCE FOR DERIVATIVE CLASSIFICATION AND REDACTION",
       "start_date": "2023-07-21",
-      "end_date": "2026-09-17",
+      "end_date": "2027-09-17",
       "naics_code": "541715",
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC32",
@@ -2433,27 +2454,6 @@
       ]
     },
     {
-      "id": "CONT_AWD_W911QX25FA054_9700_W911QX25DA011_9700",
-      "award_id": "W911QX25FA054",
-      "recipient": "SCALE AI, INC.",
-      "recipient_slug": "scale-ai-inc",
-      "amount": 2882872,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Department of the Army",
-      "description": "ARTIFICIAL INTELLIGENCE SUPPORT FOR BASIC AND APPLIED RESEARCH OF THE ARMY RESEARCH LABORATORY",
-      "start_date": "2025-08-26",
-      "end_date": "2026-10-27",
-      "naics_code": "541715",
-      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
-      "psc_code": "AC33",
-      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; EXPERIMENTAL DEVELOPMENT",
-      "pop_state": "DC",
-      "matched_keywords": [
-        "artificial intelligence"
-      ]
-    },
-    {
       "id": "CONT_AWD_HR001119C0114_9700_-NONE-_-NONE-",
       "award_id": "HR001119C0114",
       "recipient": "RTX BBN TECHNOLOGIES, INC.",
@@ -2471,6 +2471,28 @@
       "psc_desc": "R&D- DEFENSE OTHER: OTHER (BASIC RESEARCH)",
       "pop_state": "MA",
       "matched_keywords": [
+        "machine learning"
+      ]
+    },
+    {
+      "id": "CONT_AWD_N0017325C2428_9700_-NONE-_-NONE-",
+      "award_id": "N0017325C2428",
+      "recipient": "STRATEGIC ANALYSIS, INC.",
+      "recipient_slug": "strategic-analysis-inc",
+      "amount": 2800169.36,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Navy",
+      "description": "HUMAN SYSTEMS INTEGRATION CONSIDERATIONS WITH ARTIFICIAL INTELLIGENCE / MACHINE LEARNING TECHNOLOGIES",
+      "start_date": "2025-05-30",
+      "end_date": "2027-05-29",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC11",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; BASIC RESEARCH",
+      "pop_state": "DC",
+      "matched_keywords": [
+        "artificial intelligence",
         "machine learning"
       ]
     },
@@ -2699,7 +2721,7 @@
       "sub_agency": "Defense Advanced Research Projects Agency",
       "description": "ARTIFICIAL INTELLIGENCE QUANTIFIED (AIQ)",
       "start_date": "2025-05-09",
-      "end_date": "2026-11-09",
+      "end_date": "2027-01-11",
       "naics_code": "541715",
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AA12",
@@ -2781,7 +2803,7 @@
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
       "sub_agency": "Defense Logistics Agency",
-      "description": "BASE YEAR TASK ORDER AWARDED TO SCALE AI UNDER THEIR INDEFINITE DELIVERY INDEFINITE QUANTITY IDIQ FOR EMERGENT IVBAA0001-22 HACKATHON AMENDMENT 15 FOR LARGE LANGUAGE MODELS (LLM) FOR THE DEFENSE LOGISTICS AGENCY (DLA)",
+      "description": "BASE YEAR TASK ORDER AWARDED TO SCALE AI UNDER THEIR INDEFINITE DELIVERY INDEFINITE QUANTITY IDIQ FOR EMERGENT IVBAA0001-22 HACKATHON AMENDMENT 15 FOR LARGE LANGUAGE MODELS (LLM)\\NFOR THE DEFENSE LOGISTICS AGENCY (DLA)",
       "start_date": "2024-09-27",
       "end_date": "2026-10-08",
       "naics_code": "541715",
@@ -2834,28 +2856,6 @@
       "pop_state": "MA",
       "matched_keywords": [
         "artificial intelligence"
-      ]
-    },
-    {
-      "id": "CONT_AWD_N0017325C2428_9700_-NONE-_-NONE-",
-      "award_id": "N0017325C2428",
-      "recipient": "STRATEGIC ANALYSIS, INC.",
-      "recipient_slug": "strategic-analysis-inc",
-      "amount": 2351740.63,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Department of the Navy",
-      "description": "HUMAN SYSTEMS INTEGRATION CONSIDERATIONS WITH ARTIFICIAL INTELLIGENCE / MACHINE LEARNING TECHNOLOGIES",
-      "start_date": "2025-05-30",
-      "end_date": "2027-05-29",
-      "naics_code": "541715",
-      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
-      "psc_code": "AC11",
-      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; BASIC RESEARCH",
-      "pop_state": "DC",
-      "matched_keywords": [
-        "artificial intelligence",
-        "machine learning"
       ]
     },
     {
@@ -3462,7 +3462,7 @@
       "award_id": "FA865124FB014",
       "recipient": "DYNETICS, INC.",
       "recipient_slug": "dynetics-inc",
-      "amount": 1932900,
+      "amount": 1956634,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
       "sub_agency": "Department of the Air Force",
@@ -4025,7 +4025,7 @@
       "sub_agency": "Department of the Air Force",
       "description": "AUTONOMOUS FAULT MANAGEMENT FOR HYPERSONIC VEHICLES USING ARTIFICIAL INTELLIGENCE/MACHINE LEARNING.",
       "start_date": "2024-09-06",
-      "end_date": "2026-06-08",
+      "end_date": "2026-12-07",
       "naics_code": "541715",
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC32",
@@ -4799,6 +4799,27 @@
       ]
     },
     {
+      "id": "CONT_AWD_W912CG25C0001_9700_-NONE-_-NONE-",
+      "award_id": "W912CG25C0001",
+      "recipient": "RTX BBN TECHNOLOGIES, INC.",
+      "recipient_slug": "rtx-bbn-technologies-inc",
+      "amount": 1522683.99,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Army",
+      "description": "AWARDED TO RAYTHEON TECHNOLOGIES TO DEVELOP MEDICAL ARTIFICIAL INTELLIGENCE (AI) AGENTS TO OBSERVE, DETECT, AND EVALUATE MEDICAL PERFORMANCE IN TRAINING.",
+      "start_date": "2024-12-19",
+      "end_date": "2027-02-04",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AJ12",
+      "psc_desc": "GENERAL SCIENCE AND TECHNOLOGY R&D SERVICES; GENERAL SCIENCE AND TECHNOLOGY; APPLIED RESEARCH",
+      "pop_state": "MN",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
       "id": "CONT_AWD_FA873022C0040_9700_-NONE-_-NONE-",
       "award_id": "FA873022C0040",
       "recipient": "GBL SYSTEMS CORPORATION",
@@ -5098,6 +5119,27 @@
       ]
     },
     {
+      "id": "CONT_AWD_FA230426C0017_9700_-NONE-_-NONE-",
+      "award_id": "FA230426C0017",
+      "recipient": "BEYOND3 INC.",
+      "recipient_slug": "beyond3-inc",
+      "amount": 1447780,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Air Force",
+      "description": "BEYOND3 MARKETPLACE: ARTIFICIAL INTELLIGENCE-POWERED DILIGENCE AND INNOVATION PLATFORM FOR DEFENSE AND SPACE",
+      "start_date": "2026-08-28",
+      "end_date": "2026-08-28",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC32",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; APPLIED RESEARCH",
+      "pop_state": "VA",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
       "id": "CONT_AWD_N6600123C4701_9700_-NONE-_-NONE-",
       "award_id": "N6600123C4701",
       "recipient": "EXPEDITION TECHNOLOGY, LLC",
@@ -5151,7 +5193,7 @@
       "sub_agency": "Department of the Army",
       "description": "PREDICTIVEIQ - SBIR PHASE II SEQUENTIAL FOR DATA-DRIVEN & PHYSICS INFORMED MACHINE LEARNING FOR ADVANCED DIAGNOSTICS & PROGNOSTICS (PPMX), FOR GVSC, PM XM30 COMBAT VEHICLE.",
       "start_date": "2024-08-28",
-      "end_date": "2026-08-27",
+      "end_date": "2026-11-27",
       "naics_code": "541715",
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC12",
@@ -6144,7 +6186,7 @@
       "sub_agency": "Department of the Air Force",
       "description": "ARTIFICIAL INTELLIGENCE ENHANCED ADAPTIVE RISK ANALYTICS AND AUTOMATED BRIEFING PRODUCT FOR MILITARY AND COMMERCIAL AVIATION",
       "start_date": "2025-05-23",
-      "end_date": "2027-08-23",
+      "end_date": "2027-10-22",
       "naics_code": "541715",
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC32",
@@ -6771,15 +6813,15 @@
     {
       "id": "CONT_AWD_FA864924P1053_9700_-NONE-_-NONE-",
       "award_id": "FA864924P1053",
-      "recipient": "DATAWORLD, INC.",
-      "recipient_slug": "dataworld-inc",
+      "recipient": "CYBERHILL INTEL LLC",
+      "recipient_slug": "cyberhill-intel-llc",
       "amount": 1247511,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
       "sub_agency": "Department of the Air Force",
       "description": "REVOLUTIONIZING UNITED STATES AIR FORCE TRAINING WITH ARTIFICIAL INTELLIGENCE-DRIVEN CURRICULUM OPTIMIZATION",
       "start_date": "2024-08-28",
-      "end_date": "2026-05-28",
+      "end_date": "2026-12-31",
       "naics_code": "541715",
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC32",
@@ -7490,27 +7532,6 @@
       ]
     },
     {
-      "id": "CONT_AWD_W912CG25C0001_9700_-NONE-_-NONE-",
-      "award_id": "W912CG25C0001",
-      "recipient": "RTX BBN TECHNOLOGIES, INC.",
-      "recipient_slug": "rtx-bbn-technologies-inc",
-      "amount": 1122817.99,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Department of the Army",
-      "description": "AWARDED TO RAYTHEON TECHNOLOGIES TO DEVELOP MEDICAL ARTIFICIAL INTELLIGENCE (AI) AGENTS TO OBSERVE, DETECT, AND EVALUATE MEDICAL PERFORMANCE IN TRAINING.",
-      "start_date": "2024-12-19",
-      "end_date": "2027-02-04",
-      "naics_code": "541715",
-      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
-      "psc_code": "AJ12",
-      "psc_desc": "GENERAL SCIENCE AND TECHNOLOGY R&D SERVICES; GENERAL SCIENCE AND TECHNOLOGY; APPLIED RESEARCH",
-      "pop_state": "MN",
-      "matched_keywords": [
-        "artificial intelligence"
-      ]
-    },
-    {
       "id": "CONT_AWD_FA864925P0347_9700_-NONE-_-NONE-",
       "award_id": "FA864925P0347",
       "recipient": "STREET SMARTS VR INC",
@@ -7860,7 +7881,7 @@
       "sub_agency": "Department of the Air Force",
       "description": "ARTIFICIAL INTELLIGENCE WORKSTATION AND MIXED REALITY F-16 SIMULATOR",
       "start_date": "2025-09-11",
-      "end_date": "2026-09-10",
+      "end_date": "2026-12-31",
       "naics_code": "541715",
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC13",
@@ -9059,6 +9080,27 @@
       ]
     },
     {
+      "id": "CONT_AWD_W911QX25FA013_9700_W911QX24D0009_9700",
+      "award_id": "W911QX25FA013",
+      "recipient": "CARNEGIE-MELLON UNIVERSITY",
+      "recipient_slug": "carnegie-mellon-university",
+      "amount": 500000,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Army",
+      "description": "RESEARCH AND DEVELOPMENT - TRANSFORMING AERIAL VEHICLE DETECTION WITH GENERATIVE ARTIFICIAL INTELLIGENCE (AI): SYNTHETIC DATA AND FAILURE ANALYSIS INNOVATIONS",
+      "start_date": "2025-05-22",
+      "end_date": "2027-01-28",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC12",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; APPLIED RESEARCH",
+      "pop_state": "PA",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
       "id": "CONT_AWD_68HERC25C0007_6800_-NONE-_-NONE-",
       "award_id": "68HERC25C0007",
       "recipient": "VALIS INSIGHTS, INC.",
@@ -9733,27 +9775,6 @@
       "pop_state": "OH",
       "matched_keywords": [
         "machine learning"
-      ]
-    },
-    {
-      "id": "CONT_AWD_W911QX25FA013_9700_W911QX24D0009_9700",
-      "award_id": "W911QX25FA013",
-      "recipient": "CARNEGIE-MELLON UNIVERSITY",
-      "recipient_slug": "carnegie-mellon-university",
-      "amount": 350000,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Department of the Army",
-      "description": "RESEARCH AND DEVELOPMENT - TRANSFORMING AERIAL VEHICLE DETECTION WITH GENERATIVE ARTIFICIAL INTELLIGENCE (AI): SYNTHETIC DATA AND FAILURE ANALYSIS INNOVATIONS",
-      "start_date": "2025-05-22",
-      "end_date": "2027-01-28",
-      "naics_code": "541715",
-      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
-      "psc_code": "AC12",
-      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; APPLIED RESEARCH",
-      "pop_state": "PA",
-      "matched_keywords": [
-        "artificial intelligence"
       ]
     },
     {
@@ -11801,7 +11822,7 @@
       "agency": "Department of Veterans Affairs",
       "agency_slug": "department-of-veterans-affairs",
       "sub_agency": "Department of Veterans Affairs",
-      "description": "VISN 22 RADIOLOGY GRAPHIC SERVERS FOR ARTIFICIAL INTELLIGENCE PROCUREMENT FOR THE BLACKFORD AI PLATFORM           EO 14398",
+      "description": "VISN 22 RADIOLOGY GRAPHIC SERVERS FOR ARTIFICIAL INTELLIGENCE PROCUREMENT FOR THE BLACKFORD AI PLATFORM\\NEO 14398",
       "start_date": "2026-02-27",
       "end_date": "2027-02-26",
       "naics_code": "541519",
@@ -12812,6 +12833,28 @@
       ]
     },
     {
+      "id": "CONT_AWD_FA864926P0328_9700_-NONE-_-NONE-",
+      "award_id": "FA864926P0328",
+      "recipient": "LONECYPRESSAI INC.",
+      "recipient_slug": "lonecypressai-inc",
+      "amount": 109973,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Air Force",
+      "description": "FRACTION: DISTRIBUTED COMPUTING FRAMEWORK FOR ARTIFICIAL INTELLIGENCE (AI)/ MACHINE LEARNING (ML) TRAINING",
+      "start_date": "2026-07-29",
+      "end_date": "2026-10-29",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC32",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; APPLIED RESEARCH",
+      "pop_state": "WA",
+      "matched_keywords": [
+        "artificial intelligence",
+        "machine learning"
+      ]
+    },
+    {
       "id": "CONT_AWD_FA864924P0871_9700_-NONE-_-NONE-",
       "award_id": "FA864924P0871",
       "recipient": "LITTLE PLACE LABS INC.",
@@ -12853,6 +12896,27 @@
       "matched_keywords": [
         "artificial intelligence",
         "ai"
+      ]
+    },
+    {
+      "id": "CONT_AWD_FA864926P0363_9700_-NONE-_-NONE-",
+      "award_id": "FA864926P0363",
+      "recipient": "MIXMODE INC",
+      "recipient_slug": "mixmode-inc",
+      "amount": 109951,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Air Force",
+      "description": "ENHANCING CONTINUOUS NETWORK TRAFFIC MONITORING WITH THIRD WAVE ARTIFICIAL INTELLIGENCE",
+      "start_date": "2026-08-05",
+      "end_date": "2026-11-09",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC32",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; APPLIED RESEARCH",
+      "pop_state": "CA",
+      "matched_keywords": [
+        "artificial intelligence"
       ]
     },
     {
@@ -13298,6 +13362,28 @@
       "pop_state": "VA",
       "matched_keywords": [
         "artificial intelligence"
+      ]
+    },
+    {
+      "id": "CONT_AWD_FA864926P0261_9700_-NONE-_-NONE-",
+      "award_id": "FA864926P0261",
+      "recipient": "FIDES INFO. SYS., INC.",
+      "recipient_slug": "fides-info-sys-inc",
+      "amount": 109542,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Air Force",
+      "description": "TRUSTED ARTIFICIAL INTELLIGENCE/MACHINE LEARNING (AI/ML) PLATFORM FOR SIGNALS INTELLIGENCE-PUBLICLY AVAILABLE INFORMATION (SIGINT-PAI) FUSION AND ANOMALOUS THREAT DETECTION: MAIVN (MODULAR ARTIFICIAL INTELLIGENCE FOR VERIFICATION AND NEUTRALIZATION)",
+      "start_date": "2026-07-31",
+      "end_date": "2026-10-29",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC32",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; APPLIED RESEARCH",
+      "pop_state": "MD",
+      "matched_keywords": [
+        "artificial intelligence",
+        "machine learning"
       ]
     },
     {
@@ -16291,7 +16377,7 @@
       "sub_agency": "Defense Information Systems Agency",
       "description": "CHIEF DIGITAL AND ARTIFICIAL INTELLIGENCE OFFICE (CDAO) ALGORITHMIC WARFARE (AW) (PROJECTS PUBLICLY AVAILABLE INFORMATION (PAI) AND COLLECTED EXPLOITABLE MATERIALS (CEM)) CLOUD SUPPORT",
       "start_date": "2023-09-30",
-      "end_date": "2024-09-29",
+      "end_date": "2026-09-29",
       "naics_code": "518210",
       "naics_desc": "COMPUTING INFRASTRUCTURE PROVIDERS, DATA PROCESSING, WEB HOSTING, AND RELATED SERVICES",
       "psc_code": "DB10",
