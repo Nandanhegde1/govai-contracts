@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T07:42:57.546Z",
-  "count": 773,
+  "generated_at": "2026-12-06T20:38:20.149Z",
+  "count": 774,
   "window": {
     "start": "2023-10-01",
     "end": "2026-12-06"
@@ -3439,8 +3439,8 @@
     {
       "id": "CONT_AWD_HQ086026CE012_9700_-NONE-_-NONE-",
       "award_id": "HQ086026CE012",
-      "recipient": "CORNERSTONE RESEARCH GROUP INC",
-      "recipient_slug": "cornerstone-research-group-inc",
+      "recipient": "CORNERSTONE RESEARCH GROUP, LLC",
+      "recipient_slug": "cornerstone-research-group-llc",
       "amount": 1958007,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
@@ -8379,6 +8379,27 @@
       ]
     },
     {
+      "id": "CONT_AWD_16PBGC26T0014_1665_16PBGC19D0021_1665",
+      "award_id": "16PBGC26T0014",
+      "recipient": "DELOITTE CONSULTING LLP",
+      "recipient_slug": "deloitte-consulting-llp",
+      "amount": 779241.54,
+      "agency": "Pension Benefit Guaranty Corporation",
+      "agency_slug": "pension-benefit-guaranty-corporation",
+      "sub_agency": "Pension Benefit Guaranty Corporation",
+      "description": "THE PURPOSE OF THIS TASK ORDER (TO) IS TO PROVIDE CLMS TRIAGE PROCESS AUTOMATION AND ARTIFICIAL INTELLIGENCE (AI) ENHANCEMENTS",
+      "start_date": "2026-09-29",
+      "end_date": "2027-09-28",
+      "naics_code": "541519",
+      "naics_desc": "OTHER COMPUTER RELATED SERVICES",
+      "psc_code": "DF01",
+      "psc_desc": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+      "pop_state": "DC",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
       "id": "CONT_AWD_9523ZY23C0008_9507_-NONE-_-NONE-",
       "award_id": "9523ZY23C0008",
       "recipient": "SOHUM SYSTEMS LLC",
@@ -11964,8 +11985,8 @@
     {
       "id": "CONT_AWD_HQ086025C7500_9700_-NONE-_-NONE-",
       "award_id": "HQ086025C7500",
-      "recipient": "CORNERSTONE RESEARCH GROUP INC",
-      "recipient_slug": "cornerstone-research-group-inc",
+      "recipient": "CORNERSTONE RESEARCH GROUP, LLC",
+      "recipient_slug": "cornerstone-research-group-llc",
       "amount": 154991.5,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
@@ -12046,6 +12067,27 @@
       ]
     },
     {
+      "id": "CONT_AWD_FA860425CB086_9700_-NONE-_-NONE-",
+      "award_id": "FA860425CB086",
+      "recipient": "FIREFLOWER AI INC",
+      "recipient_slug": "fireflower-ai-inc",
+      "amount": 150000,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Air Force",
+      "description": "INVESTIGATE THE FEASIBILITY OF LEVERAGING GENERATIVE ARTIFICIAL INTELLIGENCE  (GENAI) TO ACCELERATE AND IMPROVE THE ACCURACY OF INTELLIGENCE ANALYSIS FROM COMPLEX, MULTI-FORMAT SOURCE DOCUMENTS.",
+      "start_date": "2025-08-28",
+      "end_date": "2026-02-27",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC11",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; BASIC RESEARCH",
+      "pop_state": "CA",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
       "id": "CONT_AWD_FA860425CB069_9700_-NONE-_-NONE-",
       "award_id": "FA860425CB069",
       "recipient": "INTELLIGENIC, INC",
@@ -12065,27 +12107,6 @@
       "matched_keywords": [
         "artificial intelligence",
         "ai"
-      ]
-    },
-    {
-      "id": "CONT_AWD_FA860425CB086_9700_-NONE-_-NONE-",
-      "award_id": "FA860425CB086",
-      "recipient": "FIREFLOWER AI INC",
-      "recipient_slug": "fireflower-ai-inc",
-      "amount": 150000,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Department of the Air Force",
-      "description": "INVESTIGATE THE FEASIBILITY OF LEVERAGING GENERATIVE ARTIFICIAL INTELLIGENCE  (GENAI) TO ACCELERATE AND IMPROVE THE ACCURACY OF INTELLIGENCE ANALYSIS FROM COMPLEX, MULTI-FORMAT SOURCE DOCUMENTS.",
-      "start_date": "2025-08-28",
-      "end_date": "2026-02-27",
-      "naics_code": "541715",
-      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
-      "psc_code": "AC11",
-      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; BASIC RESEARCH",
-      "pop_state": "CA",
-      "matched_keywords": [
-        "artificial intelligence"
       ]
     },
     {
@@ -13069,8 +13090,8 @@
     {
       "id": "CONT_AWD_FA864924P0814_9700_-NONE-_-NONE-",
       "award_id": "FA864924P0814",
-      "recipient": "STAT HEALTH INFORMATICS, INC.",
-      "recipient_slug": "stat-health-informatics-inc",
+      "recipient": "LUMIA HEALTH, INC.",
+      "recipient_slug": "lumia-health-inc",
       "amount": 109921,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
@@ -14824,7 +14845,7 @@
     {
       "id": "CONT_AWD_FA864926P0152_9700_-NONE-_-NONE-",
       "award_id": "FA864926P0152",
-      "recipient": "NEURODYNE, INC",
+      "recipient": "NEURODYNE, .INC.",
       "recipient_slug": "neurodyne-inc",
       "amount": 74871,
       "agency": "Department of Defense",
@@ -15245,8 +15266,8 @@
     {
       "id": "CONT_AWD_FA864924P0651_9700_-NONE-_-NONE-",
       "award_id": "FA864924P0651",
-      "recipient": "STAT HEALTH INFORMATICS, INC.",
-      "recipient_slug": "stat-health-informatics-inc",
+      "recipient": "LUMIA HEALTH, INC.",
+      "recipient_slug": "lumia-health-inc",
       "amount": 74550,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
