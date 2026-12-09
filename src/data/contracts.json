@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T18:39:50.967Z",
-  "count": 774,
+  "generated_at": "2026-12-09T11:35:23.310Z",
+  "count": 775,
   "window": {
     "start": "2023-10-01",
-    "end": "2026-12-08"
+    "end": "2026-12-09"
   },
   "contracts": [
     {
@@ -11,7 +11,7 @@
       "award_id": "47QFCA26F0018",
       "recipient": "BOOZ ALLEN HAMILTON INC",
       "recipient_slug": "booz-allen-hamilton-inc",
-      "amount": 246288168,
+      "amount": 255715269,
       "agency": "General Services Administration",
       "agency_slug": "general-services-administration",
       "sub_agency": "Federal Acquisition Service",
@@ -5433,6 +5433,27 @@
       "psc_code": "DF01",
       "psc_desc": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
       "pop_state": "CO",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "id": "CONT_AWD_2032H527F00010_2050_NNG15SC71B_8000",
+      "award_id": "2032H527F00010",
+      "recipient": "FCN, INC.",
+      "recipient_slug": "fcn-inc",
+      "amount": 1305142.8,
+      "agency": "Department of the Treasury",
+      "agency_slug": "department-of-the-treasury",
+      "sub_agency": "Internal Revenue Service",
+      "description": "GOOGLE CONTACT CENTER ARTIFICIAL INTELLIGENCE SUPPORT SERVICES",
+      "start_date": "2026-12-05",
+      "end_date": "2027-06-04",
+      "naics_code": "541519",
+      "naics_desc": "OTHER COMPUTER RELATED SERVICES",
+      "psc_code": "DA01",
+      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+      "pop_state": "MD",
       "matched_keywords": [
         "artificial intelligence"
       ]
