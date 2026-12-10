@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:14:46.342Z",
+  "generated_at": "2026-12-10T22:57:22.701Z",
   "count": 775,
   "window": {
     "start": "2023-10-01",
@@ -988,6 +988,27 @@
       ]
     },
     {
+      "id": "CONT_AWD_75N97A26F10001_7529_HHSN316201200018W_7529",
+      "award_id": "75N97A26F10001",
+      "recipient": "DELOITTE CONSULTING LLP",
+      "recipient_slug": "deloitte-consulting-llp",
+      "amount": 8484758.7,
+      "agency": "Department of Health and Human Services",
+      "agency_slug": "department-of-health-and-human-services",
+      "sub_agency": "National Institutes of Health",
+      "description": "PROFESSIONAL SERVICES FOR STRATEGIC IT COMMUNICATIONS, CHANGE MANAGEMENT, AND INTEGRATION OF SUCH WITH IT PLATFORMS, ADOPTION AND USE OF ARTIFICIAL INTELLIGENCE, AND BEST PRACTICES.",
+      "start_date": "2025-12-12",
+      "end_date": "2027-06-11",
+      "naics_code": "541512",
+      "naics_desc": "COMPUTER SYSTEMS DESIGN SERVICES",
+      "psc_code": "DA01",
+      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+      "pop_state": "VA",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
       "id": "CONT_AWD_HR001118C0058_9700_-NONE-_-NONE-",
       "award_id": "HR001118C0058",
       "recipient": "AMENTUM TECHNOLOGY, INC.",
@@ -1266,27 +1287,6 @@
       "pop_state": "CA",
       "matched_keywords": [
         "machine learning"
-      ]
-    },
-    {
-      "id": "CONT_AWD_75N97A26F10001_7529_HHSN316201200018W_7529",
-      "award_id": "75N97A26F10001",
-      "recipient": "DELOITTE CONSULTING LLP",
-      "recipient_slug": "deloitte-consulting-llp",
-      "amount": 5730279.67,
-      "agency": "Department of Health and Human Services",
-      "agency_slug": "department-of-health-and-human-services",
-      "sub_agency": "National Institutes of Health",
-      "description": "PROFESSIONAL SERVICES FOR STRATEGIC IT COMMUNICATIONS, CHANGE MANAGEMENT, AND INTEGRATION OF SUCH WITH IT PLATFORMS, ADOPTION AND USE OF ARTIFICIAL INTELLIGENCE, AND BEST PRACTICES.",
-      "start_date": "2025-12-12",
-      "end_date": "2026-12-11",
-      "naics_code": "541512",
-      "naics_desc": "COMPUTER SYSTEMS DESIGN SERVICES",
-      "psc_code": "DA01",
-      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
-      "pop_state": "VA",
-      "matched_keywords": [
-        "artificial intelligence"
       ]
     },
     {
