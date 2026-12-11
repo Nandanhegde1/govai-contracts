@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T22:57:22.701Z",
+  "generated_at": "2026-12-11T15:17:03.845Z",
   "count": 775,
   "window": {
     "start": "2023-10-01",
-    "end": "2026-12-10"
+    "end": "2026-12-11"
   },
   "contracts": [
     {
@@ -5524,8 +5524,8 @@
     {
       "id": "CONT_AWD_HT942525C0009_9700_-NONE-_-NONE-",
       "award_id": "HT942525C0009",
-      "recipient": "LUMIA HEALTH, INC.",
-      "recipient_slug": "lumia-health-inc",
+      "recipient": "STAT HEALTH INFORMATICS, INC.",
+      "recipient_slug": "stat-health-informatics-inc",
       "amount": 1299698,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
@@ -13111,8 +13111,8 @@
     {
       "id": "CONT_AWD_FA864924P0814_9700_-NONE-_-NONE-",
       "award_id": "FA864924P0814",
-      "recipient": "LUMIA HEALTH, INC.",
-      "recipient_slug": "lumia-health-inc",
+      "recipient": "STAT HEALTH INFORMATICS, INC.",
+      "recipient_slug": "stat-health-informatics-inc",
       "amount": 109921,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
@@ -15287,8 +15287,8 @@
     {
       "id": "CONT_AWD_FA864924P0651_9700_-NONE-_-NONE-",
       "award_id": "FA864924P0651",
-      "recipient": "LUMIA HEALTH, INC.",
-      "recipient_slug": "lumia-health-inc",
+      "recipient": "STAT HEALTH INFORMATICS, INC.",
+      "recipient_slug": "stat-health-informatics-inc",
       "amount": 74550,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
