@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T15:17:03.845Z",
-  "count": 775,
+  "generated_at": "2026-12-12T09:42:11.311Z",
+  "count": 774,
   "window": {
     "start": "2023-10-01",
-    "end": "2026-12-11"
+    "end": "2026-12-12"
   },
   "contracts": [
     {
@@ -1201,27 +1201,6 @@
       "matched_keywords": [
         "machine learning",
         "ai"
-      ]
-    },
-    {
-      "id": "CONT_AWD_47QFCA26F0033_4732_47QTCA20D00EN_4732",
-      "award_id": "47QFCA26F0033",
-      "recipient": "NAVITAS BUSINESS CONSULTING, INC.",
-      "recipient_slug": "navitas-business-consulting-inc",
-      "amount": 6431676.8,
-      "agency": "General Services Administration",
-      "agency_slug": "general-services-administration",
-      "sub_agency": "Federal Acquisition Service",
-      "description": "CHIEF DIGITAL ARTIFICIAL INTELLIGENCE OFFICE ENTERPRISE ARCHITECTURE (CDAO EA) TASK ORDER AWARD",
-      "start_date": "2026-09-08",
-      "end_date": "2027-09-07",
-      "naics_code": "541511",
-      "naics_desc": "CUSTOM COMPUTER PROGRAMMING SERVICES",
-      "psc_code": "DF01",
-      "psc_desc": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
-      "pop_state": "DC",
-      "matched_keywords": [
-        "artificial intelligence"
       ]
     },
     {
@@ -7033,7 +7012,7 @@
       "sub_agency": "Department of the Air Force",
       "description": "BRINGING SECURE ARTIFICIAL INTELLIGENCE TO FLIGHTLINE QUALITY ASSURANCE",
       "start_date": "2026-02-27",
-      "end_date": "2026-06-28",
+      "end_date": "2027-06-28",
       "naics_code": "541715",
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC32",
