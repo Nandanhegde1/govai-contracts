@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T09:42:11.311Z",
+  "generated_at": "2026-12-13T04:34:39.882Z",
   "count": 774,
   "window": {
     "start": "2023-10-01",
-    "end": "2026-12-12"
+    "end": "2026-12-13"
   },
   "contracts": [
     {
@@ -6970,7 +6970,7 @@
       "sub_agency": "Department of the Air Force",
       "description": "ACCELERATING MULTI-SOURCE INTELLIGENCE ANALYSIS AND DECISION MAKING WITH ARTIFICIAL INTELLIGENCE-DRIVEN MODEL CHAINING",
       "start_date": "2025-08-05",
-      "end_date": "2026-07-10",
+      "end_date": "2027-05-25",
       "naics_code": "541715",
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC32",
@@ -9237,7 +9237,7 @@
       "sub_agency": "Department of Veterans Affairs",
       "description": "ARTIFICIAL INTELLIGENCE LLM API",
       "start_date": "2026-06-12",
-      "end_date": "2026-12-12",
+      "end_date": "2026-12-19",
       "naics_code": "541519",
       "naics_desc": "OTHER COMPUTER RELATED SERVICES",
       "psc_code": "DA01",
