@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T21:10:01.180Z",
-  "count": 774,
+  "generated_at": "2026-12-17T06:00:20.752Z",
+  "count": 777,
   "window": {
     "start": "2023-10-01",
-    "end": "2026-12-16"
+    "end": "2026-12-17"
   },
   "contracts": [
     {
@@ -844,7 +844,7 @@
       "award_id": "HR001124C0309",
       "recipient": "SYSTEMS & TECHNOLOGY RESEARCH LLC",
       "recipient_slug": "systems-technology-research-llc",
-      "amount": 10103719.05,
+      "amount": 10056982.6,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
       "sub_agency": "Defense Advanced Research Projects Agency",
@@ -1027,6 +1027,27 @@
       "pop_state": "VA",
       "matched_keywords": [
         "machine learning"
+      ]
+    },
+    {
+      "id": "CONT_AWD_36C10B26F0046_3600_NNG15SD26B_8000",
+      "award_id": "36C10B26F0046",
+      "recipient": "THUNDERCAT TECHNOLOGY, LLC",
+      "recipient_slug": "thundercat-technology-llc",
+      "amount": 7177500,
+      "agency": "Department of Veterans Affairs",
+      "agency_slug": "department-of-veterans-affairs",
+      "sub_agency": "Department of Veterans Affairs",
+      "description": "REFLEXAI FY26 BASE. THE CONTRACTOR SHALL PROVIDE TECHNICAL AND FUNCTIONAL SUPPORT TO THE OFFICE OF SUICIDE PREVENTION (OSP) INCLUDING THE VETERAN CRISIS LINE (VCL) CALL CENTER, IN ARTIFICIAL INTELLIGENCE (AI) POWERED ROLEPLAYING SIMULATION TRAINING.",
+      "start_date": "2025-12-15",
+      "end_date": "2027-12-14",
+      "naics_code": "541519",
+      "naics_desc": "OTHER COMPUTER RELATED SERVICES",
+      "psc_code": "DA10",
+      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+      "pop_state": "VA",
+      "matched_keywords": [
+        "artificial intelligence"
       ]
     },
     {
@@ -1502,6 +1523,27 @@
       ]
     },
     {
+      "id": "CONT_AWD_FA865022F6403_9700_FA865022D6401_9700",
+      "award_id": "FA865022F6403",
+      "recipient": "PARALLAX ADVANCED RESEARCH CORP",
+      "recipient_slug": "parallax-advanced-research-corp",
+      "amount": 5109864,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Air Force",
+      "description": "MACHINE LEARNING ANALYTICS",
+      "start_date": "2022-05-06",
+      "end_date": "2027-05-06",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC12",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; APPLIED RESEARCH",
+      "pop_state": "OH",
+      "matched_keywords": [
+        "machine learning"
+      ]
+    },
+    {
       "id": "CONT_AWD_36C10B25F0039_3600_NNG15SD26B_8000",
       "award_id": "36C10B25F0039",
       "recipient": "THUNDERCAT TECHNOLOGY, LLC",
@@ -1626,27 +1668,6 @@
       "pop_state": "VA",
       "matched_keywords": [
         "artificial intelligence"
-      ]
-    },
-    {
-      "id": "CONT_AWD_FA865022F6403_9700_FA865022D6401_9700",
-      "award_id": "FA865022F6403",
-      "recipient": "PARALLAX ADVANCED RESEARCH CORP",
-      "recipient_slug": "parallax-advanced-research-corp",
-      "amount": 4982508,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Department of the Air Force",
-      "description": "MACHINE LEARNING ANALYTICS",
-      "start_date": "2022-05-06",
-      "end_date": "2027-05-05",
-      "naics_code": "541715",
-      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
-      "psc_code": "AC12",
-      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; APPLIED RESEARCH",
-      "pop_state": "OH",
-      "matched_keywords": [
-        "machine learning"
       ]
     },
     {
@@ -2031,27 +2052,6 @@
       ]
     },
     {
-      "id": "CONT_AWD_36C10B26F0046_3600_NNG15SD26B_8000",
-      "award_id": "36C10B26F0046",
-      "recipient": "THUNDERCAT TECHNOLOGY, LLC",
-      "recipient_slug": "thundercat-technology-llc",
-      "amount": 3892500,
-      "agency": "Department of Veterans Affairs",
-      "agency_slug": "department-of-veterans-affairs",
-      "sub_agency": "Department of Veterans Affairs",
-      "description": "REFLEXAI FY26 BASE. THE CONTRACTOR SHALL PROVIDE TECHNICAL AND FUNCTIONAL SUPPORT TO THE OFFICE OF SUICIDE PREVENTION (OSP) INCLUDING THE VETERAN CRISIS LINE (VCL) CALL CENTER, IN ARTIFICIAL INTELLIGENCE (AI) POWERED ROLEPLAYING SIMULATION TRAINING.",
-      "start_date": "2025-12-15",
-      "end_date": "2026-12-14",
-      "naics_code": "541519",
-      "naics_desc": "OTHER COMPUTER RELATED SERVICES",
-      "psc_code": "DA10",
-      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
-      "pop_state": "VA",
-      "matched_keywords": [
-        "artificial intelligence"
-      ]
-    },
-    {
       "id": "CONT_AWD_36C10B22N00040003_3600_36C10B21D0004_3600",
       "award_id": "36C10B22N00040003",
       "recipient": "ODDBALL, INC.",
@@ -2204,7 +2204,7 @@
       "award_id": "HR001124C0353",
       "recipient": "BAE SYSTEMS INFORMATION & ELECTRONIC SYSTEMS INTEGRATION INC",
       "recipient_slug": "bae-systems-information-electronic-systems-integration-inc",
-      "amount": 3409688,
+      "amount": 3314485.3,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
       "sub_agency": "Defense Advanced Research Projects Agency",
@@ -4491,7 +4491,7 @@
       "sub_agency": "Department of the Air Force",
       "description": "TACTICAL ASSAULT KIT (TAK) DATA COLLECTION TO DEVELOP AND DELIVER THE TACTICAL ASSAULT KIT (TAK) MACHINE LEARNING (ML) DATA (TAK MLD) PLATFORM.",
       "start_date": "2024-05-23",
-      "end_date": "2026-09-30",
+      "end_date": "2026-12-31",
       "naics_code": "541715",
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC12",
@@ -6144,7 +6144,7 @@
       "sub_agency": "Department of the Air Force",
       "description": "RECOGNIZED CYBERSPACE PICTURE: EMPOWERING INTELLIGENCE ANALYSTS THROUGH ARTIFICIAL INTELLIGENCE-DRIVEN CYBER TRIAGE AND ATTRIBUTION",
       "start_date": "2025-09-18",
-      "end_date": "2026-09-21",
+      "end_date": "2026-12-21",
       "naics_code": "541715",
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC32",
@@ -7653,6 +7653,27 @@
       "psc_code": "AC33",
       "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; EXPERIMENTAL DEVELOPMENT",
       "pop_state": "NM",
+      "matched_keywords": [
+        "machine learning"
+      ]
+    },
+    {
+      "id": "CONT_AWD_HDTRA126C0026_9700_-NONE-_-NONE-",
+      "award_id": "HDTRA126C0026",
+      "recipient": "KARAGOZIAN & CASE, INC.",
+      "recipient_slug": "karagozian-case-inc",
+      "amount": 1074769.13,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Defense Threat Reduction Agency",
+      "description": "SMALL BUSINESS TECHNOLOGY TRANSFER (STTR) PHASE II SEQUENTIAL. CHEMICAL KINETICS MACHINE LEARNING LIBRARY (CHEM-ML) FOR COMBUSTION AND REACTIVE FLOWS.",
+      "start_date": "2026-09-21",
+      "end_date": "2028-09-20",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC33",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; EXPERIMENTAL DEVELOPMENT",
+      "pop_state": "CA",
       "matched_keywords": [
         "machine learning"
       ]
@@ -10011,6 +10032,27 @@
       ]
     },
     {
+      "id": "CONT_AWD_693JJ327C000001_6925_-NONE-_-NONE-",
+      "award_id": "693JJ327C000001",
+      "recipient": "UNIVERSITY OF NORTH CAROLINA AT CHARLOTTE",
+      "recipient_slug": "university-of-north-carolina-at-charlotte",
+      "amount": 300000,
+      "agency": "Department of Transportation",
+      "agency_slug": "department-of-transportation",
+      "sub_agency": "Federal Highway Administration",
+      "description": "THIS CONTRACT IS ESTABLISHED TO AWARD A CONTRACT FOR HARNESSING SUPER INTELLIGENCE (SI), MACHINE LEARNING (ML), AND ADVANCED DATA ANALYTICS: REVOLUTIONIZING CONSTRUCTION CONTRACTING AND ADMINISTRATION.",
+      "start_date": "2026-12-15",
+      "end_date": "2029-12-14",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AS12",
+      "psc_desc": "TRANSPORTATION R&D SERVICES; SURFACE TRANSPORTATION, PUBLIC TRANSIT, AND RAIL; APPLIED RESEARCH",
+      "pop_state": "NC",
+      "matched_keywords": [
+        "machine learning"
+      ]
+    },
+    {
       "id": "CONT_AWD_693JJ326F00159N_6925_693JJ323D000034_6925",
       "award_id": "693JJ326F00159N",
       "recipient": "SYNTEK TECHNOLOGIES, INC.",
@@ -10585,6 +10627,27 @@
       "pop_state": "MD",
       "matched_keywords": [
         "large language model"
+      ]
+    },
+    {
+      "id": "CONT_AWD_FA230426C0034_9700_-NONE-_-NONE-",
+      "award_id": "FA230426C0034",
+      "recipient": "ERADRIVE, INC.",
+      "recipient_slug": "eradrive-inc",
+      "amount": 249791.32,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Air Force",
+      "description": "ERADRIVE ARTIFICIAL INTELLIGENCE (ERA-AI) FOR SPACE DOMAIN AWARENESS",
+      "start_date": "2026-09-11",
+      "end_date": "2026-12-11",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC32",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; APPLIED RESEARCH",
+      "pop_state": "CA",
+      "matched_keywords": [
+        "artificial intelligence"
       ]
     },
     {
