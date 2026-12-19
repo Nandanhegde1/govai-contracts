@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T05:24:44.074Z",
-  "count": 785,
+  "generated_at": "2026-12-19T12:24:06.891Z",
+  "count": 787,
   "window": {
     "start": "2023-10-01",
     "end": "2026-12-19"
@@ -983,6 +983,27 @@
       "psc_code": "AC35",
       "psc_desc": "NATIONAL DEFENSE R&D SVCS; DEFENSE-RELATED ACTIVITIES; R&D FACILITIES & MAJ EQUIP",
       "pop_state": "VA",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "id": "CONT_AWD_FA822826C0007_9700_-NONE-_-NONE-",
+      "award_id": "FA822826C0007",
+      "recipient": "SHIPCOM FEDERAL SOLUTIONS LLC",
+      "recipient_slug": "shipcom-federal-solutions-llc",
+      "amount": 9287034.89,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Air Force",
+      "description": "THE PURPOSE OF THIS REQUIREMENT IS TO PROCURE ARTIFICIAL INTELLIGENCE TEST PROGRAM SETS IN SUPPORT OF THE 309TH EMXG.",
+      "start_date": "2026-08-04",
+      "end_date": "2028-08-03",
+      "naics_code": "541511",
+      "naics_desc": "CUSTOM COMPUTER PROGRAMMING SERVICES",
+      "psc_code": "R425",
+      "psc_desc": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+      "pop_state": "TX",
       "matched_keywords": [
         "artificial intelligence"
       ]
@@ -3482,6 +3503,27 @@
       ]
     },
     {
+      "id": "CONT_AWD_FA251824P0012_9700_-NONE-_-NONE-",
+      "award_id": "FA251824P0012",
+      "recipient": "NYLA TECHNOLOGY SOLUTIONS, INC.",
+      "recipient_slug": "nyla-technology-solutions-inc",
+      "amount": 1990316.16,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Air Force",
+      "description": "SPACE OPERATIONS COMMAND CHIEF DATA AND ARTIFICIAL INTELLIGENCE OFFICE (SPOC/CDAO) ENTERPRISE DATA SUPPORT (EDS) SERVICES.",
+      "start_date": "2024-09-30",
+      "end_date": "2027-09-29",
+      "naics_code": "541512",
+      "naics_desc": "COMPUTER SYSTEMS DESIGN SERVICES",
+      "psc_code": "DF01",
+      "psc_desc": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+      "pop_state": "CO",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
       "id": "CONT_AWD_FA460019FZ003_9700_FA460018D0001_9700",
       "award_id": "FA460019FZ003",
       "recipient": "LINQUEST CORPORATION",
@@ -5497,27 +5539,6 @@
       "psc_code": "AS22",
       "psc_desc": "TRANSPORTATION R&D SERVICES; AEROSPACE RESEARCH; APPLIED RESEARCH",
       "pop_state": "MD",
-      "matched_keywords": [
-        "artificial intelligence"
-      ]
-    },
-    {
-      "id": "CONT_AWD_FA251824P0012_9700_-NONE-_-NONE-",
-      "award_id": "FA251824P0012",
-      "recipient": "NYLA TECHNOLOGY SOLUTIONS, INC.",
-      "recipient_slug": "nyla-technology-solutions-inc",
-      "amount": 1307333.2,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Department of the Air Force",
-      "description": "SPACE OPERATIONS COMMAND CHIEF DATA AND ARTIFICIAL INTELLIGENCE OFFICE (SPOC/CDAO) ENTERPRISE DATA SUPPORT (EDS) SERVICES.",
-      "start_date": "2024-09-30",
-      "end_date": "2026-09-29",
-      "naics_code": "541512",
-      "naics_desc": "COMPUTER SYSTEMS DESIGN SERVICES",
-      "psc_code": "DF01",
-      "psc_desc": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
-      "pop_state": "CO",
       "matched_keywords": [
         "artificial intelligence"
       ]
@@ -14185,6 +14206,27 @@
       "psc_code": "7B20",
       "psc_desc": "IT AND TELECOM - HIGH PERFORMANCE COMPUTE (HARDWARE AND PERPETUAL LICENSE SOFTWARE)",
       "pop_state": "CA",
+      "matched_keywords": [
+        "machine learning"
+      ]
+    },
+    {
+      "id": "CONT_AWD_W912HZ26CA050_9700_-NONE-_-NONE-",
+      "award_id": "W912HZ26CA050",
+      "recipient": "THE RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK",
+      "recipient_slug": "the-research-foundation-for-the-state-university-of-new-york",
+      "amount": 94426,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Army",
+      "description": "BAA 26-0019 PHYSICS-CONTINUOUS MACHINE LEARNING FOR DAMAGE PROFILE PREDICTION OF LOW-CRESTED AND EMERGENT RUBBLE-MOUND BREAKWATERS",
+      "start_date": "2026-09-14",
+      "end_date": "2027-09-13",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AH12",
+      "psc_desc": "NATURAL RESOURCES AND ENVIRONMENT R&D SERVICES; WATER RESOURCES; APPLIED RESEARCH",
+      "pop_state": "NY",
       "matched_keywords": [
         "machine learning"
       ]
