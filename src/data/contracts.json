@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T21:26:12.420Z",
+  "generated_at": "2026-12-20T05:13:06.838Z",
   "count": 787,
   "window": {
     "start": "2023-10-01",
-    "end": "2026-12-19"
+    "end": "2026-12-20"
   },
   "contracts": [
     {
@@ -3054,27 +3054,6 @@
       ]
     },
     {
-      "id": "CONT_AWD_69319521F100003_6955_693JJ320A000016_6925",
-      "award_id": "69319521F100003",
-      "recipient": "INCENTIVE TECHNOLOGY GROUP LLC",
-      "recipient_slug": "incentive-technology-group-llc",
-      "amount": 2209255.2,
-      "agency": "Department of Transportation",
-      "agency_slug": "department-of-transportation",
-      "sub_agency": "Federal Transit Administration",
-      "description": "THE PURPOSE OF THIS CALL ORDER IS TO PROVIDE MACHINE LEARNING CONTRACT SUPPORT.",
-      "start_date": "2021-02-25",
-      "end_date": "2025-07-23",
-      "naics_code": "541513",
-      "naics_desc": "COMPUTER FACILITIES MANAGEMENT SERVICES",
-      "psc_code": "DA01",
-      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
-      "pop_state": "DC",
-      "matched_keywords": [
-        "machine learning"
-      ]
-    },
-    {
       "id": "CONT_AWD_36C10B25C0049_3600_-NONE-_-NONE-",
       "award_id": "36C10B25C0049",
       "recipient": "SGL360, LLC",
@@ -3845,6 +3824,27 @@
       "pop_state": "NJ",
       "matched_keywords": [
         "artificial intelligence"
+      ]
+    },
+    {
+      "id": "CONT_AWD_69319521F100003_6955_693JJ320A000016_6925",
+      "award_id": "69319521F100003",
+      "recipient": "INCENTIVE TECHNOLOGY GROUP LLC",
+      "recipient_slug": "incentive-technology-group-llc",
+      "amount": 1859022.2,
+      "agency": "Department of Transportation",
+      "agency_slug": "department-of-transportation",
+      "sub_agency": "Federal Transit Administration",
+      "description": "THE PURPOSE OF THIS CALL ORDER IS TO PROVIDE MACHINE LEARNING CONTRACT SUPPORT.",
+      "start_date": "2021-02-25",
+      "end_date": "2025-07-23",
+      "naics_code": "541513",
+      "naics_desc": "COMPUTER FACILITIES MANAGEMENT SERVICES",
+      "psc_code": "DA01",
+      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+      "pop_state": "DC",
+      "matched_keywords": [
+        "machine learning"
       ]
     },
     {
@@ -7806,6 +7806,28 @@
       ]
     },
     {
+      "id": "CONT_AWD_36C10B26C0053_3600_-NONE-_-NONE-",
+      "award_id": "36C10B26C0053",
+      "recipient": "ZCORE GROUP LLC",
+      "recipient_slug": "zcore-group-llc",
+      "amount": 1067622.24,
+      "agency": "Department of Veterans Affairs",
+      "agency_slug": "department-of-veterans-affairs",
+      "sub_agency": "Department of Veterans Affairs",
+      "description": "ARTIFICIAL INTELLIGENCE LLM API",
+      "start_date": "2026-06-12",
+      "end_date": "2027-06-18",
+      "naics_code": "541519",
+      "naics_desc": "OTHER COMPUTER RELATED SERVICES",
+      "psc_code": "DA01",
+      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+      "pop_state": "NJ",
+      "matched_keywords": [
+        "artificial intelligence",
+        "llm"
+      ]
+    },
+    {
       "id": "CONT_AWD_HT001521F0194_9700_HT001520D0001_9700",
       "award_id": "HT001521F0194",
       "recipient": "VISTA DEFENSE TECHNOLOGIES, LLC",
@@ -9354,28 +9376,6 @@
       ]
     },
     {
-      "id": "CONT_AWD_36C10B26C0053_3600_-NONE-_-NONE-",
-      "award_id": "36C10B26C0053",
-      "recipient": "ZCORE GROUP LLC",
-      "recipient_slug": "zcore-group-llc",
-      "amount": 495213.6,
-      "agency": "Department of Veterans Affairs",
-      "agency_slug": "department-of-veterans-affairs",
-      "sub_agency": "Department of Veterans Affairs",
-      "description": "ARTIFICIAL INTELLIGENCE LLM API",
-      "start_date": "2026-06-12",
-      "end_date": "2026-12-19",
-      "naics_code": "541519",
-      "naics_desc": "OTHER COMPUTER RELATED SERVICES",
-      "psc_code": "DA01",
-      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
-      "pop_state": "NJ",
-      "matched_keywords": [
-        "artificial intelligence",
-        "llm"
-      ]
-    },
-    {
       "id": "CONT_AWD_70FA3126F00000078_7022_47QTCB21D0194_4732",
       "award_id": "70FA3126F00000078",
       "recipient": "WINTRIO LLC",
@@ -9840,6 +9840,27 @@
       "matched_keywords": [
         "artificial intelligence",
         "machine learning"
+      ]
+    },
+    {
+      "id": "CONT_AWD_70RDA125FR0000005_7001_NNG15SD02B_8000",
+      "award_id": "70RDA125FR0000005",
+      "recipient": "PANAMERICA COMPUTERS, INC.",
+      "recipient_slug": "panamerica-computers-inc",
+      "amount": 374836.27,
+      "agency": "Department of Homeland Security",
+      "agency_slug": "department-of-homeland-security",
+      "sub_agency": "Office of Procurement Operations",
+      "description": "DUE-DILIGENCE ARTIFICIAL INTELLIGENCE WEB-BASED ANALYTIC TOOL.",
+      "start_date": "2024-12-31",
+      "end_date": "2027-12-30",
+      "naics_code": "541519",
+      "naics_desc": "OTHER COMPUTER RELATED SERVICES",
+      "psc_code": "DA10",
+      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+      "pop_state": "VA",
+      "matched_keywords": [
+        "artificial intelligence"
       ]
     },
     {
@@ -10921,27 +10942,6 @@
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC12",
       "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; APPLIED RESEARCH",
-      "pop_state": "VA",
-      "matched_keywords": [
-        "artificial intelligence"
-      ]
-    },
-    {
-      "id": "CONT_AWD_70RDA125FR0000005_7001_NNG15SD02B_8000",
-      "award_id": "70RDA125FR0000005",
-      "recipient": "PANAMERICA COMPUTERS, INC.",
-      "recipient_slug": "panamerica-computers-inc",
-      "amount": 246179.96,
-      "agency": "Department of Homeland Security",
-      "agency_slug": "department-of-homeland-security",
-      "sub_agency": "Office of Procurement Operations",
-      "description": "DUE-DILIGENCE ARTIFICIAL INTELLIGENCE WEB-BASED ANALYTIC TOOL.",
-      "start_date": "2024-12-31",
-      "end_date": "2026-12-30",
-      "naics_code": "541519",
-      "naics_desc": "OTHER COMPUTER RELATED SERVICES",
-      "psc_code": "DA10",
-      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
       "pop_state": "VA",
       "matched_keywords": [
         "artificial intelligence"
