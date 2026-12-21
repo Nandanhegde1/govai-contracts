@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T21:41:54.885Z",
-  "count": 787,
+  "generated_at": "2026-12-21T05:49:22.932Z",
+  "count": 788,
   "window": {
     "start": "2023-10-01",
-    "end": "2026-12-20"
+    "end": "2026-12-21"
   },
   "contracts": [
     {
@@ -222,6 +222,28 @@
       ]
     },
     {
+      "id": "CONT_AWD_W56KGU25C0004_9700_-NONE-_-NONE-",
+      "award_id": "W56KGU25C0004",
+      "recipient": "CAMGIAN CORPORATION",
+      "recipient_slug": "camgian-corporation",
+      "amount": 36412575,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Army",
+      "description": "DEVELOPMENT OF ADVANCED DATA-DRIVEN COGNITIVE DECISION AIDS AND THE ASSOCIATED TOOLS/INFRASTRUCTURE TO DEMONSTRATE THESE AIDS. ARTIFICIAL INTELLIGENCE BASED SYSTEM FRAMEWORK AND ENABLING TOOLS TO SUPPORT THE IMPLEMENTATION OF MACHINE LEARNING (ML).",
+      "start_date": "2025-02-14",
+      "end_date": "2028-11-13",
+      "naics_code": "541511",
+      "naics_desc": "CUSTOM COMPUTER PROGRAMMING SERVICES",
+      "psc_code": "AJ12",
+      "psc_desc": "GENERAL SCIENCE AND TECHNOLOGY R&D SERVICES; GENERAL SCIENCE AND TECHNOLOGY; APPLIED RESEARCH",
+      "pop_state": "MS",
+      "matched_keywords": [
+        "artificial intelligence",
+        "machine learning"
+      ]
+    },
+    {
       "id": "CONT_AWD_W519TC25F0241_9700_W52P1J22G0174_9700",
       "award_id": "W519TC25F0241",
       "recipient": "BYTECUBED, LLC",
@@ -302,28 +324,6 @@
       "psc_code": "AC35",
       "psc_desc": "NATIONAL DEFENSE R&D SVCS; DEFENSE-RELATED ACTIVITIES; R&D FACILITIES & MAJ EQUIP",
       "pop_state": "MA",
-      "matched_keywords": [
-        "artificial intelligence",
-        "machine learning"
-      ]
-    },
-    {
-      "id": "CONT_AWD_W56KGU25C0004_9700_-NONE-_-NONE-",
-      "award_id": "W56KGU25C0004",
-      "recipient": "CAMGIAN CORPORATION",
-      "recipient_slug": "camgian-corporation",
-      "amount": 21112575,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Department of the Army",
-      "description": "DEVELOPMENT OF ADVANCED DATA-DRIVEN COGNITIVE DECISION AIDS AND THE ASSOCIATED TOOLS/INFRASTRUCTURE TO DEMONSTRATE THESE AIDS. ARTIFICIAL INTELLIGENCE BASED SYSTEM FRAMEWORK AND ENABLING TOOLS TO SUPPORT THE IMPLEMENTATION OF MACHINE LEARNING (ML).",
-      "start_date": "2025-02-14",
-      "end_date": "2027-11-13",
-      "naics_code": "541511",
-      "naics_desc": "CUSTOM COMPUTER PROGRAMMING SERVICES",
-      "psc_code": "AJ12",
-      "psc_desc": "GENERAL SCIENCE AND TECHNOLOGY R&D SERVICES; GENERAL SCIENCE AND TECHNOLOGY; APPLIED RESEARCH",
-      "pop_state": "MS",
       "matched_keywords": [
         "artificial intelligence",
         "machine learning"
@@ -506,7 +506,7 @@
       "award_id": "FA239125CB010",
       "recipient": "UNIVERSITY OF DAYTON",
       "recipient_slug": "university-of-dayton",
-      "amount": 16160573.4,
+      "amount": 16110489.19,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
       "sub_agency": "Department of the Air Force",
@@ -3331,6 +3331,27 @@
       "matched_keywords": [
         "artificial intelligence",
         "machine learning"
+      ]
+    },
+    {
+      "id": "CONT_AWD_W5170126CA240_9700_-NONE-_-NONE-",
+      "award_id": "W5170126CA240",
+      "recipient": "VOXCROFT ANALYTICS INC",
+      "recipient_slug": "voxcroft-analytics-inc",
+      "amount": 1999744.4,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Army",
+      "description": "DEVELOPMENT OF A SUITE OF ARTIFICIAL INTELLIGENCE ENABLED CAPABILITIES FOR MACHINE TRANSLATION, MEDIA NARRATIVE ANALYSIS, AND FOREIGN PROPAGANDA DETECTION.",
+      "start_date": "2026-09-28",
+      "end_date": "2028-09-27",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC12",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; APPLIED RESEARCH",
+      "pop_state": "MA",
+      "matched_keywords": [
+        "artificial intelligence"
       ]
     },
     {
