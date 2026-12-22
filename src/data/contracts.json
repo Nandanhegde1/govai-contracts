@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T00:44:06.533Z",
-  "count": 788,
+  "generated_at": "2026-12-22T14:14:51.904Z",
+  "count": 793,
   "window": {
     "start": "2023-10-01",
     "end": "2026-12-22"
@@ -460,6 +460,27 @@
       ]
     },
     {
+      "id": "CONT_AWD_FA239125CB010_9700_-NONE-_-NONE-",
+      "award_id": "FA239125CB010",
+      "recipient": "UNIVERSITY OF DAYTON",
+      "recipient_slug": "university-of-dayton",
+      "amount": 16648891.13,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Air Force",
+      "description": "HYBRID ARTIFICIAL INTELLIGENCE AND AUTONOMY RESEARCH AND DEVELOPMENT CONSIDERED OPERATIONALLY RELEVANT AND EXPLAINABLE (HAARDCORE)",
+      "start_date": "2025-08-25",
+      "end_date": "2028-02-24",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC13",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; EXPERIMENTAL DEVELOPMENT",
+      "pop_state": "OH",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
       "id": "CONT_AWD_HR001120C0090_9700_-NONE-_-NONE-",
       "award_id": "HR001120C0090",
       "recipient": "PERATON LABS INC",
@@ -502,32 +523,11 @@
       ]
     },
     {
-      "id": "CONT_AWD_FA239125CB010_9700_-NONE-_-NONE-",
-      "award_id": "FA239125CB010",
-      "recipient": "UNIVERSITY OF DAYTON",
-      "recipient_slug": "university-of-dayton",
-      "amount": 16110489.19,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Department of the Air Force",
-      "description": "HYBRID ARTIFICIAL INTELLIGENCE AND AUTONOMY RESEARCH AND DEVELOPMENT CONSIDERED OPERATIONALLY RELEVANT AND EXPLAINABLE (HAARDCORE)",
-      "start_date": "2025-08-25",
-      "end_date": "2028-02-24",
-      "naics_code": "541715",
-      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
-      "psc_code": "AC13",
-      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; EXPERIMENTAL DEVELOPMENT",
-      "pop_state": "OH",
-      "matched_keywords": [
-        "artificial intelligence"
-      ]
-    },
-    {
       "id": "CONT_AWD_W31P4Q21F0332_9700_W31P4Q18D0002_9700",
       "award_id": "W31P4Q21F0332",
       "recipient": "GEORGIA TECH APPLIED RESEARCH CORP",
       "recipient_slug": "georgia-tech-applied-research-corp",
-      "amount": 15445179.27,
+      "amount": 15642270.27,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
       "sub_agency": "Department of the Army",
@@ -586,6 +586,28 @@
       ]
     },
     {
+      "id": "CONT_AWD_SP470125C0100_9700_-NONE-_-NONE-",
+      "award_id": "SP470125C0100",
+      "recipient": "CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY",
+      "recipient_slug": "credence-management-solutions-limited-liability-company",
+      "amount": 14441639.2,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Defense Logistics Agency",
+      "description": "PROCUREMENT INTEGRATED ENTERPRISE ENVIRONMENT ARTIFICIAL INTELLIGENCE MACHINE LEARNING TRANSFORMATION",
+      "start_date": "2025-09-25",
+      "end_date": "2027-09-24",
+      "naics_code": "541511",
+      "naics_desc": "CUSTOM COMPUTER PROGRAMMING SERVICES",
+      "psc_code": "DA01",
+      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+      "pop_state": "VA",
+      "matched_keywords": [
+        "artificial intelligence",
+        "machine learning"
+      ]
+    },
+    {
       "id": "CONT_AWD_1333BJ26F00284002_1344_1333LB24A00000001_1323",
       "award_id": "1333BJ26F00284002",
       "recipient": "FOUR POINTS TECHNOLOGY, L.L.C.",
@@ -604,28 +626,6 @@
       "pop_state": "VA",
       "matched_keywords": [
         "artificial intelligence"
-      ]
-    },
-    {
-      "id": "CONT_AWD_SP470125C0100_9700_-NONE-_-NONE-",
-      "award_id": "SP470125C0100",
-      "recipient": "CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY",
-      "recipient_slug": "credence-management-solutions-limited-liability-company",
-      "amount": 13569052.8,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Defense Logistics Agency",
-      "description": "PROCUREMENT INTEGRATED ENTERPRISE ENVIRONMENT ARTIFICIAL INTELLIGENCE MACHINE LEARNING TRANSFORMATION",
-      "start_date": "2025-09-25",
-      "end_date": "2027-09-24",
-      "naics_code": "541511",
-      "naics_desc": "CUSTOM COMPUTER PROGRAMMING SERVICES",
-      "psc_code": "DA01",
-      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
-      "pop_state": "VA",
-      "matched_keywords": [
-        "artificial intelligence",
-        "machine learning"
       ]
     },
     {
@@ -2518,6 +2518,27 @@
       ]
     },
     {
+      "id": "CONT_AWD_SP470125C0049_9700_-NONE-_-NONE-",
+      "award_id": "SP470125C0049",
+      "recipient": "HARRISBURG UNIVERSITY OF SCIENCE & TECHNOLOGY",
+      "recipient_slug": "harrisburg-university-of-science-technology",
+      "amount": 2831802.1,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Defense Logistics Agency",
+      "description": "ENABLING MANUFACTURING, RE-MANUFACTURING, REPAIR AND EXPEDITIONARY MANUFACTURING THROUGH ARTIFICIAL INTELLIGENCE ASSISTED DIGITAL PROCESSES",
+      "start_date": "2025-04-02",
+      "end_date": "2027-06-30",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC33",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; EXPERIMENTAL DEVELOPMENT",
+      "pop_state": "PA",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
       "id": "CONT_AWD_HR001119C0114_9700_-NONE-_-NONE-",
       "award_id": "HR001119C0114",
       "recipient": "RTX BBN TECHNOLOGIES, INC.",
@@ -2663,27 +2684,6 @@
       "psc_code": "7A21",
       "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
       "pop_state": "MD",
-      "matched_keywords": [
-        "artificial intelligence"
-      ]
-    },
-    {
-      "id": "CONT_AWD_SP470125C0049_9700_-NONE-_-NONE-",
-      "award_id": "SP470125C0049",
-      "recipient": "HARRISBURG UNIVERSITY OF SCIENCE & TECHNOLOGY",
-      "recipient_slug": "harrisburg-university-of-science-technology",
-      "amount": 2656802.1,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Defense Logistics Agency",
-      "description": "ENABLING MANUFACTURING, RE-MANUFACTURING, REPAIR AND EXPEDITIONARY MANUFACTURING THROUGH ARTIFICIAL INTELLIGENCE ASSISTED DIGITAL PROCESSES",
-      "start_date": "2025-04-02",
-      "end_date": "2027-03-31",
-      "naics_code": "541715",
-      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
-      "psc_code": "AC33",
-      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; EXPERIMENTAL DEVELOPMENT",
-      "pop_state": "PA",
       "matched_keywords": [
         "artificial intelligence"
       ]
@@ -3247,6 +3247,27 @@
       ]
     },
     {
+      "id": "CONT_AWD_W5170126CA241_9700_-NONE-_-NONE-",
+      "award_id": "W5170126CA241",
+      "recipient": "HERE ENTERPRISE, INC.",
+      "recipient_slug": "here-enterprise-inc",
+      "amount": 1999984.47,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Army",
+      "description": "DEVELOPMENT OF AN ARTIFICIAL INTELLIGENCE ENABLED INTEROPERABILITY LAYER EMBEDDED WITHING THE HERE ENTERPRISE BROWSER.",
+      "start_date": "2026-09-28",
+      "end_date": "2028-03-27",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC12",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; APPLIED RESEARCH",
+      "pop_state": "NY",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
       "id": "CONT_AWD_W5170125CA290_9700_-NONE-_-NONE-",
       "award_id": "W5170125CA290",
       "recipient": "R-DEX SYSTEMS, INC.",
@@ -3519,6 +3540,27 @@
       "psc_code": "DF01",
       "psc_desc": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
       "pop_state": "CO",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "id": "CONT_AWD_W5170126CA242_9700_-NONE-_-NONE-",
+      "award_id": "W5170126CA242",
+      "recipient": "JATAWARE CORP",
+      "recipient_slug": "jataware-corp",
+      "amount": 1987984.17,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Army",
+      "description": "DEVELOPMENT OF AN ARTIFICIAL INTELLIGENCE POWERED SYSTEM THAT SYNTHESIS TACTICAL MESSAGE TRAFFIC FROM INCOMPATIBLE MILITARY COMMUNICATION PROTOCOLS INTO A UNIFIED COMMON OPERATING PICTURE.",
+      "start_date": "2026-09-28",
+      "end_date": "2028-03-27",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC12",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; APPLIED RESEARCH",
+      "pop_state": "DC",
       "matched_keywords": [
         "artificial intelligence"
       ]
@@ -9123,6 +9165,27 @@
       ]
     },
     {
+      "id": "CONT_AWD_W912HZ26CA042_9700_-NONE-_-NONE-",
+      "award_id": "W912HZ26CA042",
+      "recipient": "HOTTINGER BRUEL & KJAER SOLUTIONS LLC",
+      "recipient_slug": "hottinger-bruel-kjaer-solutions-llc",
+      "amount": 598107,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Army",
+      "description": "BAA 26-0011A APPLICATION OF MACHINE LEARNING IN STREAMFLOW AND SHOALING FORECASTING. SEE PERFORMANCE WORK STATEMENT FOR FULL REQUIREMENT DETAILS.",
+      "start_date": "2026-09-24",
+      "end_date": "2028-03-23",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AH12",
+      "psc_desc": "NATURAL RESOURCES AND ENVIRONMENT R&D SERVICES; WATER RESOURCES; APPLIED RESEARCH",
+      "pop_state": "MS",
+      "matched_keywords": [
+        "machine learning"
+      ]
+    },
+    {
       "id": "CONT_AWD_1333ND20FNB770217_1341_DOCSB134118CQ0004_1341",
       "award_id": "1333ND20FNB770217",
       "recipient": "HII MISSION TECHNOLOGIES CORP",
@@ -9543,6 +9606,27 @@
       "matched_keywords": [
         "artificial intelligence",
         "machine learning"
+      ]
+    },
+    {
+      "id": "CONT_AWD_FA252126F0392_9700_FA252126D0004_9700",
+      "award_id": "FA252126F0392",
+      "recipient": "DARK WOLF SOLUTIONS, LLC",
+      "recipient_slug": "dark-wolf-solutions-llc",
+      "amount": 454961.4,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Air Force",
+      "description": "TASK ORDER-002 FOR NEBULA ARTIFICIAL INTELLIGENCE (AI) INTEGRATION ISSUED FROM THE CLOUD CYBER SPACE INNOVATION SUPPORT CONTRACT (FA252126D0004). SEE ATTACHMENT 1 FOR STATEMENT OF WORK.",
+      "start_date": "2026-09-28",
+      "end_date": "2027-03-31",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC32",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; APPLIED RESEARCH",
+      "pop_state": "VA",
+      "matched_keywords": [
+        "artificial intelligence"
       ]
     },
     {
@@ -16401,6 +16485,27 @@
       "psc_code": "AC32",
       "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; APPLIED RESEARCH",
       "pop_state": "OH",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "id": "CONT_AWD_FA877126F0099_9700_FA877122D0005_9700",
+      "award_id": "FA877126F0099",
+      "recipient": "OMNI FED LLC",
+      "recipient_slug": "omni-fed-llc",
+      "amount": 43800,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Air Force",
+      "description": "DU T0 88 DEFENSE HEALTH AGENCY (DHA) - CHIEF DIGITAL AND ARTIFICIAL INTELLIGENCE OFFICE (CDAO)",
+      "start_date": "2026-09-24",
+      "end_date": "2027-09-23",
+      "naics_code": "541511",
+      "naics_desc": "CUSTOM COMPUTER PROGRAMMING SERVICES",
+      "psc_code": "DA01",
+      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+      "pop_state": "AL",
       "matched_keywords": [
         "artificial intelligence"
       ]
