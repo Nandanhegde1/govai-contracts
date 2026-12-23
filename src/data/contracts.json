@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T23:14:22.796Z",
-  "count": 793,
+  "generated_at": "2026-12-23T06:09:53.874Z",
+  "count": 795,
   "window": {
     "start": "2023-10-01",
-    "end": "2026-12-22"
+    "end": "2026-12-23"
   },
   "contracts": [
     {
@@ -32,7 +32,7 @@
       "award_id": "W911QX20C0023",
       "recipient": "ECS FEDERAL, LLC",
       "recipient_slug": "ecs-federal-llc",
-      "amount": 121014195.74,
+      "amount": 123513865.35,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
       "sub_agency": "Department of the Army",
@@ -97,13 +97,13 @@
       "award_id": "W911QX25C0002",
       "recipient": "ECS FEDERAL, LLC",
       "recipient_slug": "ecs-federal-llc",
-      "amount": 83998695.2,
+      "amount": 89805969.67,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
       "sub_agency": "Department of the Army",
       "description": "CONTRACT TO RESEARCH, DEVELOP, MODIFY, DEPLOY, OPERATE, AND MAINTAIN ARTIFICIAL INTELLIGENCE/MACHINE LEARNING (AI/ML) ALGORITHMS AND MODELS.",
       "start_date": "2025-01-30",
-      "end_date": "2027-07-29",
+      "end_date": "2027-09-24",
       "naics_code": "541715",
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC11",
@@ -861,6 +861,28 @@
       ]
     },
     {
+      "id": "CONT_AWD_W900KK26FA171_9700_W900KK22D0002_9700",
+      "award_id": "W900KK26FA171",
+      "recipient": "COLE ENGINEERING SERVICES, INC.",
+      "recipient_slug": "cole-engineering-services-inc",
+      "amount": 10260199,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Army",
+      "description": "PCTE ARTIFICIAL INTELLIGENCE (AI) CAPABILITY EXPANSION . THE CONTRACTOR SHALL PROCURE, ASSEMBLE, TEST, DELIVER, INSTALL, INTEGRATE, AND CONFIGURE A HIGH-PERFORMANCE AI INFRASTRUCTURE IN 3 PRIMARY HOSTING ENVIRONMENTS: ENT0, ENT1, AND ENT4.",
+      "start_date": "2026-09-23",
+      "end_date": "2027-08-31",
+      "naics_code": "541512",
+      "naics_desc": "COMPUTER SYSTEMS DESIGN SERVICES",
+      "psc_code": "6910",
+      "psc_desc": "TRAINING AIDS",
+      "pop_state": "FL",
+      "matched_keywords": [
+        "artificial intelligence",
+        "ai"
+      ]
+    },
+    {
       "id": "CONT_AWD_HR001124C0309_9700_-NONE-_-NONE-",
       "award_id": "HR001124C0309",
       "recipient": "SYSTEMS & TECHNOLOGY RESEARCH LLC",
@@ -929,7 +951,7 @@
       "award_id": "FA300224C0011",
       "recipient": "IPERFORMX LLC",
       "recipient_slug": "iperformx-llc",
-      "amount": 9678852,
+      "amount": 9659070.23,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
       "sub_agency": "Department of the Air Force",
@@ -12850,6 +12872,27 @@
       "matched_keywords": [
         "artificial intelligence",
         "ai"
+      ]
+    },
+    {
+      "id": "CONT_AWD_FA230426P0008_9700_-NONE-_-NONE-",
+      "award_id": "FA230426P0008",
+      "recipient": "J3D LABS INC",
+      "recipient_slug": "j3d-labs-inc",
+      "amount": 149306,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Air Force",
+      "description": "RESILIENT VOICE-ENABLED ARTIFICIAL INTELLIGENCE ASSISTANT FOR AUTONOMOUS LOGISTICS COMMAND AND CONTROL IN CONTESTED ENVIRONMENTS",
+      "start_date": "2026-09-23",
+      "end_date": "2026-12-30",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC32",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; APPLIED RESEARCH",
+      "pop_state": "CA",
+      "matched_keywords": [
+        "artificial intelligence"
       ]
     },
     {
