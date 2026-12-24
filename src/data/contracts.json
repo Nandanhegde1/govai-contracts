@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T23:08:47.474Z",
+  "generated_at": "2026-12-24T06:17:16.770Z",
   "count": 795,
   "window": {
     "start": "2023-10-01",
-    "end": "2026-12-23"
+    "end": "2026-12-24"
   },
   "contracts": [
     {
@@ -97,7 +97,7 @@
       "award_id": "W911QX25C0002",
       "recipient": "ECS FEDERAL, LLC",
       "recipient_slug": "ecs-federal-llc",
-      "amount": 89805969.67,
+      "amount": 90405969.67,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
       "sub_agency": "Department of the Army",
@@ -248,7 +248,7 @@
       "award_id": "W519TC25F0241",
       "recipient": "BYTECUBED, LLC",
       "recipient_slug": "bytecubed-llc",
-      "amount": 34571375.28,
+      "amount": 34263875.28,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
       "sub_agency": "Department of the Army",
@@ -2033,6 +2033,27 @@
       ]
     },
     {
+      "id": "CONT_AWD_70CTD026C00000007_7012_-NONE-_-NONE-",
+      "award_id": "70CTD026C00000007",
+      "recipient": "STEAMPUNK, INC.",
+      "recipient_slug": "steampunk-inc",
+      "amount": 4313041.6,
+      "agency": "Department of Homeland Security",
+      "agency_slug": "department-of-homeland-security",
+      "sub_agency": "U.S. Immigration and Customs Enforcement",
+      "description": "THIS AWARD SUPPORTS THE IMMIGRATION AND CUSTOMS ENFORCEMENT, OFFICE OF THE CHIEF INFORMATION OFFICER THROUGH THE PROVISION OF SERVICES TO RAPIDLY DESIGN, DEVELOP, AND DELIVER MISSION-ALIGNED ARTIFICIAL INTELLIGENCE (AI) CAPABILITIES.",
+      "start_date": "2026-07-01",
+      "end_date": "2027-06-30",
+      "naics_code": "541511",
+      "naics_desc": "CUSTOM COMPUTER PROGRAMMING SERVICES",
+      "psc_code": "DA01",
+      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
+      "pop_state": "VA",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
       "id": "CONT_AWD_W911QX26FA121_9700_W911QX25DA011_9700",
       "award_id": "W911QX26FA121",
       "recipient": "SCALE AI, INC.",
@@ -2177,27 +2198,6 @@
       "pop_state": "DC",
       "matched_keywords": [
         "machine learning"
-      ]
-    },
-    {
-      "id": "CONT_AWD_70CTD026C00000007_7012_-NONE-_-NONE-",
-      "award_id": "70CTD026C00000007",
-      "recipient": "STEAMPUNK, INC.",
-      "recipient_slug": "steampunk-inc",
-      "amount": 3696476.8,
-      "agency": "Department of Homeland Security",
-      "agency_slug": "department-of-homeland-security",
-      "sub_agency": "U.S. Immigration and Customs Enforcement",
-      "description": "THIS AWARD SUPPORTS THE IMMIGRATION AND CUSTOMS ENFORCEMENT, OFFICE OF THE CHIEF INFORMATION OFFICER THROUGH THE PROVISION OF SERVICES TO RAPIDLY DESIGN, DEVELOP, AND DELIVER MISSION-ALIGNED ARTIFICIAL INTELLIGENCE (AI) CAPABILITIES.",
-      "start_date": "2026-07-01",
-      "end_date": "2027-06-30",
-      "naics_code": "541511",
-      "naics_desc": "CUSTOM COMPUTER PROGRAMMING SERVICES",
-      "psc_code": "DA01",
-      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
-      "pop_state": "VA",
-      "matched_keywords": [
-        "artificial intelligence"
       ]
     },
     {
