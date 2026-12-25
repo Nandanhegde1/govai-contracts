@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T23:01:41.597Z",
-  "count": 795,
+  "generated_at": "2026-12-25T06:17:26.573Z",
+  "count": 797,
   "window": {
     "start": "2023-10-01",
-    "end": "2026-12-24"
+    "end": "2026-12-25"
   },
   "contracts": [
     {
@@ -11,7 +11,7 @@
       "award_id": "47QFCA26F0018",
       "recipient": "BOOZ ALLEN HAMILTON INC",
       "recipient_slug": "booz-allen-hamilton-inc",
-      "amount": 259955247,
+      "amount": 268987456,
       "agency": "General Services Administration",
       "agency_slug": "general-services-administration",
       "sub_agency": "Federal Acquisition Service",
@@ -399,7 +399,7 @@
       "award_id": "HR001124C0310",
       "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
       "recipient_slug": "northrop-grumman-systems-corporation",
-      "amount": 19930058,
+      "amount": 20025260,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
       "sub_agency": "Defense Advanced Research Projects Agency",
@@ -9271,6 +9271,28 @@
       ]
     },
     {
+      "id": "CONT_AWD_SP470926F0096_9700_SP470924D0075_9700",
+      "award_id": "SP470926F0096",
+      "recipient": "CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY",
+      "recipient_slug": "credence-management-solutions-limited-liability-company",
+      "amount": 541224.1,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Defense Logistics Agency",
+      "description": "DAAS ARTIFICIAL INTELLIGENCE (AI)/MACHINE LEARNING (ML) SUPPORT SERVICES",
+      "start_date": "2026-09-30",
+      "end_date": "2027-03-29",
+      "naics_code": "541519",
+      "naics_desc": "OTHER COMPUTER RELATED SERVICES",
+      "psc_code": "DF01",
+      "psc_desc": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+      "pop_state": "VA",
+      "matched_keywords": [
+        "artificial intelligence",
+        "machine learning"
+      ]
+    },
+    {
       "id": "CONT_AWD_2032L226F00052_2001_2032L226A00002_2050",
       "award_id": "2032L226F00052",
       "recipient": "THUNDERYARD LIBERTY JV LLC",
@@ -9945,6 +9967,28 @@
       "matched_keywords": [
         "artificial intelligence",
         "neural network"
+      ]
+    },
+    {
+      "id": "CONT_AWD_SP470926F0097_9700_SP470924D0041_9700",
+      "award_id": "SP470926F0097",
+      "recipient": "HORIZON INDUSTRIES, LIMITED",
+      "recipient_slug": "horizon-industries-limited",
+      "amount": 379021.56,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Defense Logistics Agency",
+      "description": "DAAS ARTIFICIAL INTELLIGENCE (AI)/MACHINE LEARNING (ML) SUPPORT SERVICE",
+      "start_date": "2026-09-30",
+      "end_date": "2027-03-29",
+      "naics_code": "541519",
+      "naics_desc": "OTHER COMPUTER RELATED SERVICES",
+      "psc_code": "DF01",
+      "psc_desc": "IT AND TELECOM - IT MANAGEMENT SUPPORT SERVICES (LABOR)",
+      "pop_state": "VA",
+      "matched_keywords": [
+        "artificial intelligence",
+        "machine learning"
       ]
     },
     {
