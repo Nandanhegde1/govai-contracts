@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T21:57:48.362Z",
-  "count": 797,
+  "generated_at": "2026-12-27T05:54:51.284Z",
+  "count": 798,
   "window": {
     "start": "2023-10-01",
-    "end": "2026-12-26"
+    "end": "2026-12-27"
   },
   "contracts": [
     {
@@ -4078,6 +4078,28 @@
       "pop_state": "MN",
       "matched_keywords": [
         "artificial intelligence"
+      ]
+    },
+    {
+      "id": "CONT_AWD_S5121A26FE025_9700_47QTCA23D0063_4732",
+      "award_id": "S5121A26FE025",
+      "recipient": "POPLICUS INCORPORATED",
+      "recipient_slug": "poplicus-incorporated",
+      "amount": 1813602,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Defense Contract Management Agency",
+      "description": "TWELVE (12) TWELVE-MONTH SUBSCRIPTION LICENSES TO THE AIR ENTERPRISE (FORMERLY GOVINI ARK) COMMERCIAL SOFTWARE-AS-A-SERVICE (SAAS) ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING ANALYTICS PLATFORM.",
+      "start_date": "2026-09-30",
+      "end_date": "2027-09-29",
+      "naics_code": "541511",
+      "naics_desc": "CUSTOM COMPUTER PROGRAMMING SERVICES",
+      "psc_code": "DA10",
+      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+      "pop_state": "VA",
+      "matched_keywords": [
+        "artificial intelligence",
+        "machine learning"
       ]
     },
     {
