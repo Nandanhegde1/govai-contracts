@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T22:24:22.394Z",
-  "count": 798,
+  "generated_at": "2026-12-28T06:50:38.033Z",
+  "count": 801,
   "window": {
     "start": "2023-10-01",
-    "end": "2026-12-27"
+    "end": "2026-12-28"
   },
   "contracts": [
     {
@@ -5203,6 +5203,27 @@
       ]
     },
     {
+      "id": "CONT_AWD_W5170126CA259_9700_-NONE-_-NONE-",
+      "award_id": "W5170126CA259",
+      "recipient": "TECHNERGETICS, LLC",
+      "recipient_slug": "technergetics-llc",
+      "amount": 1499636.4,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Army",
+      "description": "SMALL BUSINESS INNOVATION RESEARCH, PHASE II; TOPIC A254-011, ARTIFICIAL INTELLIGENCE FOR INTEROPERABILITY. THIS FURTHERS THE EFFORT CONDUCTED UNDER PHASE I CONTRACT W5170125CA252.",
+      "start_date": "2026-09-28",
+      "end_date": "2027-09-28",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC12",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; APPLIED RESEARCH",
+      "pop_state": "NY",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
       "id": "CONT_AWD_FA875020C1003_9700_-NONE-_-NONE-",
       "award_id": "FA875020C1003",
       "recipient": "RTX BBN TECHNOLOGIES, INC.",
@@ -5497,6 +5518,27 @@
       "psc_code": "DJ10",
       "psc_desc": "IT AND TELECOM - SECURITY AND COMPLIANCE AS A SERVICE",
       "pop_state": "CO",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "id": "CONT_AWD_HDTRA126C0039_9700_-NONE-_-NONE-",
+      "award_id": "HDTRA126C0039",
+      "recipient": "GOVLY, INC",
+      "recipient_slug": "govly-inc",
+      "amount": 1375000.08,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Defense Threat Reduction Agency",
+      "description": "ARTIFICIAL INTELLIGENCE-ENABLED ACQUISITION REQUIREMENTS PACKAGES FOR DTRA ACQUISITIONS",
+      "start_date": "2026-09-30",
+      "end_date": "2027-09-29",
+      "naics_code": "541511",
+      "naics_desc": "CUSTOM COMPUTER PROGRAMMING SERVICES",
+      "psc_code": "DA10",
+      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+      "pop_state": "VA",
       "matched_keywords": [
         "artificial intelligence"
       ]
@@ -7612,6 +7654,27 @@
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC11",
       "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; BASIC RESEARCH",
+      "pop_state": "MD",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "id": "CONT_AWD_W9133L26FA070_9700_47QTCH18D0006_4732",
+      "award_id": "W9133L26FA070",
+      "recipient": "OASYS INTERNATIONAL LLC",
+      "recipient_slug": "oasys-international-llc",
+      "amount": 1167684.08,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Army",
+      "description": "THE CONTRACTOR SHALL PROVIDE ALL PERSONNEL, EQUIPMENT, TOOLS, MATERIALS, SUPERVISION, AND QUALITY CONTROL NECESSARY TO PERFORM CHIEF DATA AND ARTIFICIAL INTELLIGENCE OFFICE (CDAO) SUPPORT SERVICES, AS DEFINED IN THE ATTACHED PWS.",
+      "start_date": "2026-09-30",
+      "end_date": "2027-09-29",
+      "naics_code": "541512",
+      "naics_desc": "COMPUTER SYSTEMS DESIGN SERVICES",
+      "psc_code": "DA01",
+      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SUPPORT SERVICES (LABOR)",
       "pop_state": "MD",
       "matched_keywords": [
         "artificial intelligence"
