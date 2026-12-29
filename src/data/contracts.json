@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T22:36:34.709Z",
-  "count": 801,
+  "generated_at": "2026-12-29T07:18:43.395Z",
+  "count": 806,
   "window": {
     "start": "2023-10-01",
-    "end": "2026-12-28"
+    "end": "2026-12-29"
   },
   "contracts": [
     {
@@ -2075,6 +2075,27 @@
       ]
     },
     {
+      "id": "CONT_AWD_FA852826FB014_9700_47QTCA19D00AX_4732",
+      "award_id": "FA852826FB014",
+      "recipient": "CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY",
+      "recipient_slug": "credence-management-solutions-limited-liability-company",
+      "amount": 4168693.29,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Air Force",
+      "description": "THE USG REQUIRES AUTOMATED FORECASTING FOR SPARE PARTS, REPAIRS, AND BONDED STOCK. INCLUDES HOSTING A FORECASTING SYSTEM WITHIN THE CLOUD AND THE USE OF ARTIFICIAL INTELLIGENCE (AI) TOOLS TO SUPPORT TIMELY AND INFORMED DECISIONS.",
+      "start_date": "2026-09-30",
+      "end_date": "2027-09-29",
+      "naics_code": "541519",
+      "naics_desc": "OTHER COMPUTER RELATED SERVICES",
+      "psc_code": "DA10",
+      "psc_desc": "IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE",
+      "pop_state": "GA",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
       "id": "CONT_AWD_75P00124C00044_7570_-NONE-_-NONE-",
       "award_id": "75P00124C00044",
       "recipient": "TRUSSWORKS, INC.",
@@ -2177,6 +2198,28 @@
       "pop_state": "DC",
       "matched_keywords": [
         "machine learning"
+      ]
+    },
+    {
+      "id": "CONT_AWD_SP470124F0355_9700_SP470124D0004_9700",
+      "award_id": "SP470124F0355",
+      "recipient": "SCALE AI, INC.",
+      "recipient_slug": "scale-ai-inc",
+      "amount": 3747637,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Defense Logistics Agency",
+      "description": "BASE YEAR TASK ORDER AWARDED TO SCALE AI UNDER THEIR INDEFINITE DELIVERY INDEFINITE QUANTITY IDIQ FOR EMERGENT IVBAA0001-22 HACKATHON AMENDMENT 15 FOR LARGE LANGUAGE MODELS (LLM)\\NFOR THE DEFENSE LOGISTICS AGENCY (DLA)",
+      "start_date": "2024-09-27",
+      "end_date": "2027-03-31",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC33",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; EXPERIMENTAL DEVELOPMENT",
+      "pop_state": "CA",
+      "matched_keywords": [
+        "large language model",
+        "ai"
       ]
     },
     {
@@ -2881,28 +2924,6 @@
       ]
     },
     {
-      "id": "CONT_AWD_SP470124F0355_9700_SP470124D0004_9700",
-      "award_id": "SP470124F0355",
-      "recipient": "SCALE AI, INC.",
-      "recipient_slug": "scale-ai-inc",
-      "amount": 2473818,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Defense Logistics Agency",
-      "description": "BASE YEAR TASK ORDER AWARDED TO SCALE AI UNDER THEIR INDEFINITE DELIVERY INDEFINITE QUANTITY IDIQ FOR EMERGENT IVBAA0001-22 HACKATHON AMENDMENT 15 FOR LARGE LANGUAGE MODELS (LLM)\\NFOR THE DEFENSE LOGISTICS AGENCY (DLA)",
-      "start_date": "2024-09-27",
-      "end_date": "2026-10-08",
-      "naics_code": "541715",
-      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
-      "psc_code": "AC33",
-      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; EXPERIMENTAL DEVELOPMENT",
-      "pop_state": "CA",
-      "matched_keywords": [
-        "large language model",
-        "ai"
-      ]
-    },
-    {
       "id": "CONT_AWD_W911W626FA004_9700_W911W626DA001_9700",
       "award_id": "W911W626FA004",
       "recipient": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
@@ -3345,6 +3366,27 @@
       "description": "DEEP NIGHT VISION MACHINE LEARNING ALGORITHM FOR AUTONOMOUS DRONE SWARM NAVIGATION AND SENSING TO ADDRESS A DEMONSTRATED NEED FOR ADVANCED, AUTONOMOUS UAS NAVIGATI0ON AND SENSING CAPABILITIES IN VERY LOW-LIGHT ENVIRONMENTS.",
       "start_date": "2025-08-18",
       "end_date": "2027-08-18",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC12",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; APPLIED RESEARCH",
+      "pop_state": "CA",
+      "matched_keywords": [
+        "machine learning"
+      ]
+    },
+    {
+      "id": "CONT_AWD_W5170126CA229_9700_-NONE-_-NONE-",
+      "award_id": "W5170126CA229",
+      "recipient": "ARETE ASSOCIATES",
+      "recipient_slug": "arete-associates",
+      "amount": 1999847.07,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Army",
+      "description": "SMALL BUSINESS INNOVATIVE RESEARCH, SEQUENTIAL PH II; TOPIC A214-047, HEIGHT OF BURST SCORING THROUGH MACHINE LEARNING. DIRECT TO PH II CONTRACT NUMBER, W51701-22-C-0030.",
+      "start_date": "2026-10-05",
+      "end_date": "2028-10-05",
       "naics_code": "541715",
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC12",
@@ -8656,6 +8698,27 @@
       ]
     },
     {
+      "id": "CONT_AWD_HDTRA126FE050_9700_HDTRA124D0011_9700",
+      "award_id": "HDTRA126FE050",
+      "recipient": "SIGNALSCAPE INC",
+      "recipient_slug": "signalscape-inc",
+      "amount": 800553.71,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Defense Threat Reduction Agency",
+      "description": "DEVELOP METHODOLOGIES TO CHARACTERIZE RENDER SAFE ELECTRONICS (RSE) TEST ARTICLES, CHARACTERIZE TELECOMMUNICATIONS PROTOCOLS, APPLY ARTIFICIAL INTELLIGENCE (AI) TO IMPROVE SIGNAL DETECTION METHODS.",
+      "start_date": "2026-09-30",
+      "end_date": "2027-03-31",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC33",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; EXPERIMENTAL DEVELOPMENT",
+      "pop_state": "NC",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
       "id": "CONT_AWD_80NSSC23CA003_8000_-NONE-_-NONE-",
       "award_id": "80NSSC23CA003",
       "recipient": "MOSAIC ATM, INC.",
@@ -11283,6 +11346,27 @@
       "psc_code": "7A20",
       "psc_desc": "IT AND TELECOM - APPLICATION DEVELOPMENT SOFTWARE (PERPETUAL LICENSE SOFTWARE)",
       "pop_state": "CA",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "id": "CONT_AWD_N0016726P1173_9700_-NONE-_-NONE-",
+      "award_id": "N0016726P1173",
+      "recipient": "AIR SPACE INTELLIGENCE FEDERAL, INC.",
+      "recipient_slug": "air-space-intelligence-federal-inc",
+      "amount": 235000,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Navy",
+      "description": "PROACTIVE PLANNING FOR MISSION OBJECTIVE DRIVEN LOGISTICS ARTIFICIAL INTELLIGENCE (P2MODL AI) TO SUPPORT MODERNIZATION OF THE NAVY MARITIME LOGISTICS PLANNING PROCESS",
+      "start_date": "2026-09-30",
+      "end_date": "2027-05-31",
+      "naics_code": "541512",
+      "naics_desc": "COMPUTER SYSTEMS DESIGN SERVICES",
+      "psc_code": "R425",
+      "psc_desc": "SUPPORT- PROFESSIONAL: ENGINEERING/TECHNICAL",
+      "pop_state": "DC",
       "matched_keywords": [
         "artificial intelligence"
       ]
@@ -15875,6 +15959,27 @@
       "psc_code": "AC32",
       "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; APPLIED RESEARCH",
       "pop_state": "NC",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
+      "id": "CONT_AWD_FA864926P0138_9700_-NONE-_-NONE-",
+      "award_id": "FA864926P0138",
+      "recipient": "HALITE MEDICAL INC.",
+      "recipient_slug": "halite-medical-inc",
+      "amount": 74436,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Air Force",
+      "description": "ARTIFICIAL INTELLIGENCE-DRIVEN SECURE MEDICAL INTEROPERABILITY PLATFORM FOR OPERATIONAL READINESS AND CLINICAL DECISION SUPPORT",
+      "start_date": "2026-09-29",
+      "end_date": "2026-12-29",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC32",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; APPLIED RESEARCH",
+      "pop_state": "CA",
       "matched_keywords": [
         "artificial intelligence"
       ]
