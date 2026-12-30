@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T20:06:50.931Z",
-  "count": 806,
+  "generated_at": "2026-12-30T06:41:54.985Z",
+  "count": 808,
   "window": {
     "start": "2023-10-01",
-    "end": "2026-12-29"
+    "end": "2026-12-30"
   },
   "contracts": [
     {
@@ -3825,6 +3825,28 @@
       ]
     },
     {
+      "id": "CONT_AWD_W5170126CA198_9700_-NONE-_-NONE-",
+      "award_id": "W5170126CA198",
+      "recipient": "BLACK CAPE, INC.",
+      "recipient_slug": "black-cape-inc",
+      "amount": 1899826.94,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Department of the Army",
+      "description": "SMALL BUSINESS INNOVATION RESEARCH, SEQUENTIAL PH II TOPIC A234-007, ARTIFICIAL INTELLIGENCE (AI)/ MACHINE LEARNING (ML) OPEN TOPIC. THIS CONTINUES THE EFFORT INITIATED UNDER PH II CONTRACT #, W51701-24-C-0137 AND PH I CONTRACT #, W51701-23-C-0163.",
+      "start_date": "2026-10-05",
+      "end_date": "2028-04-05",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC12",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; APPLIED RESEARCH",
+      "pop_state": "VA",
+      "matched_keywords": [
+        "artificial intelligence",
+        "machine learning"
+      ]
+    },
+    {
       "id": "CONT_AWD_W5170124C0150_9700_-NONE-_-NONE-",
       "award_id": "W5170124C0150",
       "recipient": "KNOWMADICS INC",
@@ -5446,8 +5468,8 @@
       "agency_slug": "department-of-defense",
       "sub_agency": "Department of the Air Force",
       "description": "BEYOND3 MARKETPLACE: ARTIFICIAL INTELLIGENCE-POWERED DILIGENCE AND INNOVATION PLATFORM FOR DEFENSE AND SPACE",
-      "start_date": "2026-08-28",
-      "end_date": "2026-08-28",
+      "start_date": "2026-08-27",
+      "end_date": "2027-08-30",
       "naics_code": "541715",
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC32",
@@ -5498,6 +5520,27 @@
       "matched_keywords": [
         "artificial intelligence",
         "ai"
+      ]
+    },
+    {
+      "id": "CONT_AWD_HQ003426CE097_9700_-NONE-_-NONE-",
+      "award_id": "HQ003426CE097",
+      "recipient": "AGILITY CONSULTING, LLC",
+      "recipient_slug": "agility-consulting-llc",
+      "amount": 1400564.32,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Washington Headquarters Services",
+      "description": "ARTIFICIAL INTELLIGENCE OPEN-SOURCE INTELLIGENCE SOFTWARE SUPPORT SUSTAINMENT SERVICES",
+      "start_date": "2026-09-30",
+      "end_date": "2027-09-29",
+      "naics_code": "541511",
+      "naics_desc": "CUSTOM COMPUTER PROGRAMMING SERVICES",
+      "psc_code": "R423",
+      "psc_desc": "SUPPORT- PROFESSIONAL: INTELLIGENCE",
+      "pop_state": "DC",
+      "matched_keywords": [
+        "artificial intelligence"
       ]
     },
     {
@@ -8634,6 +8677,27 @@
       ]
     },
     {
+      "id": "CONT_AWD_HDTRA126FE050_9700_HDTRA124D0011_9700",
+      "award_id": "HDTRA126FE050",
+      "recipient": "SIGNALSCAPE INC",
+      "recipient_slug": "signalscape-inc",
+      "amount": 845289.27,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Defense Threat Reduction Agency",
+      "description": "DEVELOP METHODOLOGIES TO CHARACTERIZE RENDER SAFE ELECTRONICS (RSE) TEST ARTICLES, CHARACTERIZE TELECOMMUNICATIONS PROTOCOLS, APPLY ARTIFICIAL INTELLIGENCE (AI) TO IMPROVE SIGNAL DETECTION METHODS.",
+      "start_date": "2026-09-30",
+      "end_date": "2027-03-31",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC33",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; EXPERIMENTAL DEVELOPMENT",
+      "pop_state": "NC",
+      "matched_keywords": [
+        "artificial intelligence"
+      ]
+    },
+    {
       "id": "CONT_AWD_80NSSC23CA099_8000_-NONE-_-NONE-",
       "award_id": "80NSSC23CA099",
       "recipient": "GEOLABE LLC",
@@ -8695,27 +8759,6 @@
       "matched_keywords": [
         "machine learning",
         "ai"
-      ]
-    },
-    {
-      "id": "CONT_AWD_HDTRA126FE050_9700_HDTRA124D0011_9700",
-      "award_id": "HDTRA126FE050",
-      "recipient": "SIGNALSCAPE INC",
-      "recipient_slug": "signalscape-inc",
-      "amount": 800553.71,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Defense Threat Reduction Agency",
-      "description": "DEVELOP METHODOLOGIES TO CHARACTERIZE RENDER SAFE ELECTRONICS (RSE) TEST ARTICLES, CHARACTERIZE TELECOMMUNICATIONS PROTOCOLS, APPLY ARTIFICIAL INTELLIGENCE (AI) TO IMPROVE SIGNAL DETECTION METHODS.",
-      "start_date": "2026-09-30",
-      "end_date": "2027-03-31",
-      "naics_code": "541715",
-      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
-      "psc_code": "AC33",
-      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEFENSE-RELATED ACTIVITIES; EXPERIMENTAL DEVELOPMENT",
-      "pop_state": "NC",
-      "matched_keywords": [
-        "artificial intelligence"
       ]
     },
     {
@@ -11107,8 +11150,8 @@
       "agency_slug": "department-of-defense",
       "sub_agency": "Department of the Air Force",
       "description": "ERADRIVE ARTIFICIAL INTELLIGENCE (ERA-AI) FOR SPACE DOMAIN AWARENESS",
-      "start_date": "2026-09-11",
-      "end_date": "2026-12-11",
+      "start_date": "2026-09-17",
+      "end_date": "2026-12-18",
       "naics_code": "541715",
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC32",
@@ -11128,8 +11171,8 @@
       "agency_slug": "department-of-defense",
       "sub_agency": "Department of the Air Force",
       "description": "ORBITAL DATA LAYER FOR ARTIFICIAL INTELLIGENCE",
-      "start_date": "2026-09-15",
-      "end_date": "2026-12-21",
+      "start_date": "2026-09-09",
+      "end_date": "2026-12-15",
       "naics_code": "541715",
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC32",
