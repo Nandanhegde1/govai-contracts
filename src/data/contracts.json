@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T21:27:11.937Z",
+  "generated_at": "2026-12-31T06:38:16.339Z",
   "count": 808,
   "window": {
     "start": "2023-10-01",
-    "end": "2026-12-30"
+    "end": "2026-12-31"
   },
   "contracts": [
     {
@@ -2166,7 +2166,7 @@
       "amount": 3997889.8,
       "agency": "Department of Defense",
       "agency_slug": "department-of-defense",
-      "sub_agency": "Department of the Army",
+      "sub_agency": "Defense Contract Management Agency",
       "description": "ARTIFICIAL INTELLIGENCE FOR MODELING AND SIMULATION",
       "start_date": "2023-12-08",
       "end_date": "2027-06-06",
@@ -3244,6 +3244,27 @@
       "pop_state": "MD",
       "matched_keywords": [
         "machine learning"
+      ]
+    },
+    {
+      "id": "CONT_AWD_HR001126CE030_9700_-NONE-_-NONE-",
+      "award_id": "HR001126CE030",
+      "recipient": "BAE SYSTEMS INFORMATION & ELECTRONIC SYSTEMS INTEGRATION INC",
+      "recipient_slug": "bae-systems-information-electronic-systems-integration-inc",
+      "amount": 2047757,
+      "agency": "Department of Defense",
+      "agency_slug": "department-of-defense",
+      "sub_agency": "Defense Advanced Research Projects Agency",
+      "description": "SECURING ARTIFICIAL INTELLIGENCE FOR BATTLEFIELD EFFECTIVE ROBUSTNESS",
+      "start_date": "2026-02-01",
+      "end_date": "2028-01-31",
+      "naics_code": "541715",
+      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
+      "psc_code": "AC12",
+      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; APPLIED RESEARCH",
+      "pop_state": "NH",
+      "matched_keywords": [
+        "artificial intelligence"
       ]
     },
     {
@@ -4990,27 +5011,6 @@
       "pop_state": "CA",
       "matched_keywords": [
         "machine learning"
-      ]
-    },
-    {
-      "id": "CONT_AWD_HR001126CE030_9700_-NONE-_-NONE-",
-      "award_id": "HR001126CE030",
-      "recipient": "BAE SYSTEMS INFORMATION & ELECTRONIC SYSTEMS INTEGRATION INC",
-      "recipient_slug": "bae-systems-information-electronic-systems-integration-inc",
-      "amount": 1647757,
-      "agency": "Department of Defense",
-      "agency_slug": "department-of-defense",
-      "sub_agency": "Defense Advanced Research Projects Agency",
-      "description": "SECURING ARTIFICIAL INTELLIGENCE FOR BATTLEFIELD EFFECTIVE ROBUSTNESS",
-      "start_date": "2026-02-01",
-      "end_date": "2028-01-31",
-      "naics_code": "541715",
-      "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
-      "psc_code": "AC12",
-      "psc_desc": "NATIONAL DEFENSE R&D SERVICES; DEPARTMENT OF DEFENSE - MILITARY; APPLIED RESEARCH",
-      "pop_state": "NH",
-      "matched_keywords": [
-        "artificial intelligence"
       ]
     },
     {
@@ -14815,7 +14815,7 @@
       "sub_agency": "Department of the Air Force",
       "description": "SKYWAVE: ARTIFICIAL INTELLIGENCE-DRIVEN RADIO FREQUENCY FINGERPRINTING FOR CONTESTED COMMUNICATIONS",
       "start_date": "2026-07-01",
-      "end_date": "2026-10-03",
+      "end_date": "2026-10-05",
       "naics_code": "541715",
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC32",
@@ -14878,7 +14878,7 @@
       "sub_agency": "Department of the Air Force",
       "description": "TRUST BUT VERIFY: SEEKRFLOW ARTIFICIAL INTELLIGENCE AGENTIC SUPPLY CHAIN DECISION INTELLIGENCE PLATFORM",
       "start_date": "2026-06-30",
-      "end_date": "2026-06-30",
+      "end_date": "2026-09-30",
       "naics_code": "541715",
       "naics_desc": "RESEARCH AND DEVELOPMENT IN THE PHYSICAL, ENGINEERING, AND LIFE SCIENCES (EXCEPT NANOTECHNOLOGY AND BIOTECHNOLOGY)",
       "psc_code": "AC32",
